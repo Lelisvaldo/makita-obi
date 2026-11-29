@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Prévia: telas do aparelho</title>
+<link rel="stylesheet" href="previa.css"></head><body>
+<h1>🔋 Makita OBI: telas do aparelho</h1>
+<p class="n">Todas desenhadas em <b>128×64 pixels reais</b> com <b>as fontes do firmware</b> (U8g2), ampliadas 3×. Abrindo este arquivo no navegador, as animações rodam. A tela inicial está em <b>tela-inicial.html</b> (7 versões para escolher).</p>
+
+<h2>1. Árvore completa do menu</h2>
+<div class="tree"><span class="y">Partida</span>  logo + barra de carga em forma de bateria + etapas (tela, Wi-Fi, bateria)
+<span class="y">Sem bateria</span>  animação "encaixe a bateria"
+<span class="y">Tela inicial</span>  (escolher entre as versões A a G) · girar = atalhos · apertar = Menu · CONFIRM = ler de novo
+│
+<span class="c">Menu</span>  (em lista ou em carrossel de ícones)
+├── 📊 <span class="c">Bateria</span>
+│   ├── Resumo · Células · Temperaturas · Saúde · Detalhes
+├── 📜 <span class="c">Histórico</span>
+│   ├── Últimas leituras · Apagar histórico (segurar CONFIRM)
+├── 🛠️ <span class="c">Ferramentas</span>
+│   ├── 💾 Backup da memória (salvar / ver / restaurar)
+│   ├── 🔓 Destravar ............ <span class="r">grava na bateria</span> · segurar CONFIRM 2 s
+│   ├── 🧹 Zerar contadores ..... <span class="r">grava na bateria</span> · backup automático + confirmação dupla
+│   └── 💡 LEDs da bateria (teste)
+├── 📶 <span class="c">Wi-Fi</span>
+│   ├── Status + QR code · Ligar/Desligar · Nome da rede · Senha · Endereço IP
+├── ⚙️ <span class="c">Configurações</span>
+│   ├── Brilho · Bipe · LED · Leitura automática · Desligar sozinho · Estilo do menu · Tela inicial · Restaurar padrão
+└── ℹ️ <span class="c">Sobre</span>  versão, memória, tempo ligado, teste de botões/LED/bipe
+<span class="m">Controles: girar = navegar · apertar = entrar · BACK = voltar · segurar CONFIRM = ação perigosa</span></div>
+
+<h2>2. Telas</h2>
+<div class="grid" id="g"></div>
+<script src="fontes-u8g2.js"></script><script src="oled.js"></script>
+<script>
+const MENU = [["bateria", "Bateria"], ["relogio", "Histórico"], ["chave", "Ferramentas"], ["wifi", "Wi-Fi"], ["engren", "Configurações"], ["info", "Sobre"]];
+// barra "segure": o texto se inverte onde a barra já passou
+const segure = (o, t, y, txt, fim, ms = 3200) => { const f = Math.min(1, ciclo(t, ms) / .7);
+  o.arred(2, y, 124, 14, 4, false);
+  o.txt(f < 1 ? txt : fim, 64, y + 11, f < 1 ? "6x10" : "helvB08", "c");
+  o.c.globalCompositeOperation = "difference"; o.c.fillStyle = "#fff"; o.ret(4, y + 2, Math.round(120 * f), 10);
+  o.c.globalCompositeOperation = "source-over"; return f; };
+montar([
+ {t: "Partida", d: "Logo e barra de carga em forma de bateria, que enche em ~2,5 s mostrando a etapa: tela, Wi-Fi, bateria.",
+  f(o, t) { const p = ciclo(t, 3500) / .75, f = Math.min(1, p);
+    o.iconeEsc("bateria", 2, 2, 2); o.txt("MAKITA OBI", 78, 14, "helvB08", "c"); o.txt("18V LXT  ·  v1.0", 78, 25, "5x8", "c");
+    o.arred(10, 33, 102, 16, 4, false); o.ret(112, 37, 4, 8);
+    for (let i = 0; i < 10; i++) if (i < Math.floor(f * 10)) o.ret(13 + i * 10, 36, 8, 10);
+    const et = f < .35 ? "Ligando a tela" : f < .7 ? "Ligando o Wi-Fi" : f < 1 ? "Procurando bateria" : "Pronto!";
+    o.txt(et, 64, 62, "6x10", "c"); }},
+ {t: "Sem bateria", d: "A bateria desce até o encaixe, em loop, até você encaixar uma. O LED fica apagado.",
+  f(o, t) { const y = 4 + Math.round(10 * ease(ciclo(t, 1600) / .6));
+    o.iconeEsc("bateria", 6, y, 3); o.ret(4, 52, 40, 2); o.linha(24, 56, 24, 63);
+    o.txt("Encaixe", 88, 28, "helvB12", "c"); o.txt("a bateria", 88, 44, "helvB12", "c"); o.txt("Wi-Fi ligado", 88, 60, "5x8", "c"); }},
+ {t: "Menu em lista", d: "Ícone, nome e seta. A barra de seleção desliza suave ao girar; barra de rolagem à direita.",
+  f(o, t) { o.cabecalho("lista", "MENU", (Math.round(passeio(t, MENU.length)) + 1) + "/" + MENU.length);
+    o.lista(MENU.map(([i, n]) => [i, n, ">"]), passeio(t, MENU.length)); }},
+ {t: "Menu em carrossel", d: "Ícone grande no centro, vizinhos dos lados e pontinhos embaixo. Gira e os ícones deslizam.",
+  f(o, t) { const s = passeio(t, MENU.length, 1500), k = Math.round(s), off = (s - k) * -40;
+    for (let d = -2; d <= 2; d++) { const i = k + d; if (i < 0 || i >= MENU.length) continue; const x = 52 + d * 40 + off;
+      if (d === 0) { o.arred(x - 6, 2, 36, 34, 6, false); o.iconeEsc(MENU[i][0], x, 7, 2); } else o.icone(MENU[i][0], x + 6, 14); }
+    o.txt(MENU[k][1], 64, 51, "helvB10", "c");
+    MENU.forEach((_, i) => i === k ? o.ret(46 + i * 7, 58, 5, 5) : o.moldura(47 + i * 7, 59, 3, 3)); }},
+ {t: "Bateria › Células", d: "Cinco barras na largura toda, valor alinhado à direita. A célula mais baixa fica destacada. Enchem ao abrir.",
+  f(o, t) { o.cabecalho("celulas", "CÉLULAS", "dif 2mV"); const p = entrada(t);
+    const min = Math.min(...B.cel);
+    B.cel.forEach((v, i) => { const y = 16 + i * 10; const baixa = v === min;
+      if (baixa) { o.ret(0, y - 1, 14, 9); o.cor(false); } o.txt("C" + (i + 1), 1, y + 7, "5x8"); o.cor(true);
+      o.moldura(16, y, 76, 8); o.ret(18, y + 2, Math.round(72 * (v - 3.0) / 1.2 * p), 4);
+      o.txt(v.toFixed(3), 127, y + 7, "5x8", "r"); }); }},
+ {t: "Bateria › Temperaturas", d: "Duas metades: células e MOSFET, com termômetro, valor grande e régua até o limite de 60 °C.",
+  f(o, t) { o.cabecalho("termo", "TEMPERATURAS"); o.ret(63, 16, 1, 48); const p = entrada(t);
+    [["CÉLULAS", B.tc, 0], ["MOSFET", B.tm, 65]].forEach(([n, v, x]) => {
+      o.txt(n, x + 31, 24, "5x8", "c"); o.icone("termo", x + 2, 29);
+      o.txt((v * p).toFixed(0) + "°", x + 38, 46, "logisoso16", "c");
+      o.moldura(x + 2, 55, 46, 7); o.ret(x + 4, 57, Math.round(42 * v / 60 * p), 3); o.txt("60°", x + 61, 63, "5x8", "r"); }); }},
+ {t: "Bateria › Saúde", d: "Anel com o número bem no centro, girando até o valor. À direita, o que pesou na nota.",
+  f(o, t) { o.cabecalho("coracao", "SAÚDE"); const p = entrada(t, 1500), cx = 25, cy = 39, r = 23;
+    o.arco(cx, cy, r, 1, 0, 2 * Math.PI); o.arco(cx, cy, r - 8, 1, 0, 2 * Math.PI);
+    o.arco(cx, cy, r - 4, 7, -Math.PI / 2, -Math.PI / 2 + 2 * Math.PI * B.saude / 100 * p);
+    o.txt(Math.round(B.saude * p) + "", cx, cy + 6, "helvB12", "c");
+    [["Cargas", "36"], ["Células", "ok"], ["Erros", "0"], ["Temp.", "ok"]].forEach(([a, b], i) => {
+      o.txt(a, 56, 24 + i * 11, "6x10"); o.txt(b, 126, 24 + i * 11, "helvB08", "r"); }); }},
+ {t: "Bateria › Detalhes", d: "Tabela em duas colunas: nome à esquerda, valor à direita, usando a largura toda.",
+  f(o, t) { o.cabecalho("lista", "DETALHES");
+    [["Fabricação", B.fab], ["Capacidade", "3,0 Ah"], ["Chip", "tipo 0 (grava)"], ["ROM ID", "14 0C 04 .."], ["Erro / trava", "0 / não"]].forEach(([a, b], i) => {
+      o.txt(a, 0, 23 + i * 10, "5x8"); o.txt(b, 127, 23 + i * 10, "5x8", "r"); }); }},
+ {t: "Histórico", d: "Últimas baterias lidas, com data e saúde. Guardado na C3 (não some ao desligar).",
+  f(o, t) { o.cabecalho("relogio", "HISTÓRICO", "3/20");
+    o.lista([["bateria", "BL1830B  29/11", "94%"], ["bateria", "BL1850B  28/11", "81%"], ["bateria", "BL1815N  28/11", "52%"], ["alerta", "Apagar tudo", ""]], passeio(t, 4)); }},
+ {t: "Ferramentas", d: "Ações que mexem na bateria têm o ícone e pedem para segurar CONFIRM.",
+  f(o, t) { o.cabecalho("chave", "FERRAMENTAS");
+    o.lista([["disco", "Backup", ">"], ["cadeado", "Destravar", "!"], ["vassoura", "Zerar contad.", "!"], ["lampada", "LEDs bateria", ">"]], passeio(t, 4)); }},
+ {t: "Ferramentas › Backup", d: "Os 32 bytes da memória aparecem um a um enquanto lê; no fim, confirma onde salvou.",
+  f(o, t) { o.cabecalho("disco", "BACKUP", "#04"); const n = Math.floor(Math.min(1, ciclo(t, 4000) / .6) * 32);
+    const hex = "F1 26 BD 13 14 58 00 00 64 64 40 21 D0 80 02 0E E1 D0 8E A5 60 10 00 83 F1 02 0E 82 00 42 00 0B".split(" ");
+    for (let i = 0; i < n; i++) o.txt(hex[i], (i % 8) * 16, 23 + Math.floor(i / 8) * 9, "5x8");
+    if (n >= 32) { o.ret(0, 54, 128, 10); o.cor(false); o.txt("Salvo como #04  ·  32 bytes", 64, 62, "5x8", "c"); o.cor(true); } }},
+ {t: "Ferramentas › Destravar", d: "Mostra o motivo da trava. Segurando CONFIRM a barra enche em 2 s; soltou antes, cancela. No fim: bipe e LED verde.",
+  f(o, t) { o.cabecalho("cadeado", "DESTRAVAR"); o.iconeEsc("cadeado", 2, 17, 2);
+    o.txt("TRAVADA", 32, 27, "helvB10"); o.txt("erro 1: sobrecarga", 32, 38, "5x8");
+    segure(o, t, 48, "Segure CONFIRM", "DESTRAVADA!"); }},
+ {t: "Ferramentas › Zerar contadores", d: "Mostra o que vai mudar e confirma que o backup foi salvo antes. Pede para segurar; BACK cancela.",
+  f(o, t) { o.cabecalho("vassoura", "ZERAR", "chip tipo 0");
+    o.icone("check", 0, 15); o.txt("Backup #04 salvo", 15, 24, "6x10");
+    o.txt("Cargas", 0, 36, "6x10"); o.txt("36  >  0", 127, 36, "helvB08", "r");
+    o.txt("Sobrecarga", 0, 46, "6x10"); o.txt("2  >  0", 127, 46, "helvB08", "r");
+    segure(o, t, 50, "Segure para zerar", "ZERADO!", 4000); }},
+ {t: "Wi-Fi › Status", d: "Ondas do Wi-Fi animadas, dados da rede à esquerda e QR code à direita para o celular conectar sem digitar.",
+  f(o, t) { o.cabecalho("wifi", "WI-FI", "ligado");
+    o.txt("Rede", 0, 23, "5x8"); o.txt("OpenBatteryInfo", 0, 33, "6x10"); o.txt("IP", 0, 44, "5x8"); o.txt("192.168.4.1", 0, 54, "helvB08");
+    o.txt("1 conectado", 0, 63, "5x8");
+    const q = 33, x0 = 94, y0 = 15; let s = 7; const r = () => (s = (s * 1103515245 + 12345) & 0x7fffffff) % 2;
+    o.ret(x0 - 1, y0 - 1, q + 2, q + 2); o.cor(false); o.ret(x0, y0, q, q); o.cor(true);
+    for (let j = 0; j < 31; j++) for (let i = 0; i < 31; i++) if (r()) o.ret(x0 + 1 + i, y0 + 1 + j, 1, 1);
+    [[0, 0], [24, 0], [0, 24]].forEach(([a, b]) => { o.cor(false); o.ret(x0 + a, y0 + b, 9, 9); o.cor(true); o.moldura(x0 + a + 1, y0 + b + 1, 7, 7); o.ret(x0 + a + 3, y0 + b + 3, 3, 3); }); }},
+ {t: "Wi-Fi › Endereço IP (editar)", d: "Gira para mudar o bloco destacado (setas animadas), aperta para ir ao próximo, segura CONFIRM para salvar.",
+  f(o, t) { o.cabecalho("wifi", "ENDEREÇO IP");
+    const v = 4 + Math.floor(ciclo(t, 4000) * 4), partes = ["192", "168", String(v), "1"];
+    let x = 61 - o.larg(partes.join("."), "helvB14") / 2;
+    partes.forEach((pt, i) => { const w = o.larg(pt, "helvB14"); if (i === 2) { x += 3; o.arred(x - 3, 27, w + 6, 19, 3, true); o.cor(false); }
+      o.txt(pt, x, 43, "helvB14"); o.cor(true); if (i === 2) { const b = Math.floor(t / 300) % 2;
+        o.c.beginPath(); o.c.moveTo(x + w / 2 - 4, 24 - b); o.c.lineTo(x + w / 2 + 4, 24 - b); o.c.lineTo(x + w / 2, 19 - b); o.c.fill();
+        o.c.beginPath(); o.c.moveTo(x + w / 2 - 4, 49 + b); o.c.lineTo(x + w / 2 + 4, 49 + b); o.c.lineTo(x + w / 2, 54 + b); o.c.fill(); }
+      x += w + (i === 2 ? 3 : 0); if (i < 3) x += o.txt(".", x, 43, "helvB14"); });
+    o.txt("gire muda  aperte avança", 64, 63, "5x8", "c"); }},
+ {t: "Wi-Fi › Senha (editar)", d: "Roda de letras: a letra do centro (na caixa) é a escolhida; o cursor pisca no fim do texto.",
+  f(o, t) { o.cabecalho("cadeado", "SENHA", "9/63");
+    const w = o.txt("makita20", 2, 30, "helvB10"); if (Math.floor(t / 400) % 2) o.ret(4 + w, 20, 2, 12); o.ret(0, 34, 128, 1);
+    const L = "abcdefghijklmnopqrstuvwxyz0123456789", st = Math.floor(t / 700), k = 20 + st % 10, off = (1 - ease((t % 700) / 200)) * -16;
+    for (let d = -4; d <= 4; d++) { const ch = L[(k + d + L.length) % L.length], x = 64 + d * 16 - off; o.txt(ch, x, 51, d === 0 ? "helvB12" : "6x10", "c"); }
+    o.arred(55, 38, 18, 17, 3, false); o.txt("BACK apaga  segure: salva", 64, 63, "5x8", "c"); }},
+ {t: "Configurações", d: "Valor atual alinhado à direita. Apertar entra no item; girar troca o valor na hora.",
+  f(o, t) { o.cabecalho("engren", "CONFIGURAÇÕES");
+    o.lista([["lampada", "Brilho", "75%"], ["alerta", "Bipe", "alertas"], ["celulas", "Leitura", "3 s"], ["relogio", "Desligar", "5 min"], ["lista", "Estilo menu", "lista"], ["info", "Restaurar", ""]], passeio(t, 6)); }},
+ {t: "Sobre", d: "Versão e estado do aparelho, mais o teste de botões, LED e bipe.",
+  f(o, t) { o.cabecalho("info", "SOBRE");
+    [["Versão", "1.0.0"], ["Memória livre", "182 KB"], ["Ligado há", "00:12:41"], ["Bat. interna", "3,92 V"], ["Teste", "aperte >"]].forEach(([a, b], i) => {
+      o.txt(a, 0, 23 + i * 10, "5x8"); o.txt(b, 127, 23 + i * 10, "5x8", "r"); }); }},
+], "g");
+</script></body></html>

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1100" height="760" fill="#ffffff"/>
+  <text x="550" y="34" font-size="24" font-weight="bold" text-anchor="middle" fill="#222">Ligação 1: tela, botões, LED e buzzer</text>
+  <text x="550" y="60" font-size="15" text-anchor="middle" fill="#555">Cada fio tem um número. Confira sempre o nome impresso ao lado de cada furo da placa.</text>
+
+  <!-- ESP32-C3 -->
+  <rect x="60" y="90" width="230" height="600" rx="14" fill="#1f3b73"/>
+  <rect x="140" y="70" width="70" height="34" rx="6" fill="#bbbbbb" stroke="#666"/>
+  <text x="175" y="93" font-size="13" text-anchor="middle" fill="#222">USB-C</text>
+  <text x="120" y="390" font-size="22" font-weight="bold" fill="#fff" transform="rotate(-90 120 390)" text-anchor="middle">ESP32-C3 SuperMini</text>
+  <g font-size="17" font-weight="bold" fill="#fff" text-anchor="end">
+    <text x="262" y="146">3V3</text>
+    <text x="262" y="186">G</text>
+    <text x="262" y="226">5</text>
+    <text x="262" y="266">6</text>
+    <text x="262" y="306">20</text>
+    <text x="262" y="346">21</text>
+    <text x="262" y="386">8</text>
+    <text x="262" y="426">2</text>
+    <text x="262" y="466">9</text>
+    <text x="262" y="536">7</text>
+    <text x="262" y="586">10</text>
+    <text x="262" y="646">0</text>
+  </g>
+  <g fill="#e8c34a" stroke="#806000">
+    <circle cx="278" cy="140" r="7"/><circle cx="278" cy="180" r="7"/><circle cx="278" cy="220" r="7"/>
+    <circle cx="278" cy="260" r="7"/><circle cx="278" cy="300" r="7"/><circle cx="278" cy="340" r="7"/>
+    <circle cx="278" cy="380" r="7"/><circle cx="278" cy="420" r="7"/><circle cx="278" cy="460" r="7"/>
+    <circle cx="278" cy="530" r="7"/><circle cx="278" cy="580" r="7"/><circle cx="278" cy="640" r="7"/>
+  </g>
+
+  <!-- Módulo da tela -->
+  <rect x="760" y="100" width="290" height="390" rx="14" fill="#1565c0"/>
+  <rect x="860" y="150" width="160" height="110" fill="#0b1020" stroke="#333"/>
+  <text x="940" y="210" font-size="15" text-anchor="middle" fill="#8ab4ff">OLED 1,3"</text>
+  <circle cx="940" cy="350" r="45" fill="#222" stroke="#999" stroke-width="4"/>
+  <text x="940" y="420" font-size="13" text-anchor="middle" fill="#fff">giratório</text>
+  <text x="905" y="470" font-size="16" font-weight="bold" text-anchor="middle" fill="#fff">Módulo da tela</text>
+  <g font-size="16" font-weight="bold" fill="#fff">
+    <text x="800" y="146">VCC</text>
+    <text x="800" y="186">GND</text>
+    <text x="800" y="226">SDA</text>
+    <text x="800" y="266">SCL</text>
+    <text x="800" y="306">TRA</text>
+    <text x="800" y="346">TRB</text>
+    <text x="800" y="386">PSH</text>
+    <text x="800" y="426">BAK</text>
+    <text x="800" y="466">CON</text>
+  </g>
+  <g fill="#e8c34a" stroke="#806000">
+    <circle cx="782" cy="140" r="7"/><circle cx="782" cy="180" r="7"/><circle cx="782" cy="220" r="7"/>
+    <circle cx="782" cy="260" r="7"/><circle cx="782" cy="300" r="7"/><circle cx="782" cy="340" r="7"/>
+    <circle cx="782" cy="380" r="7"/><circle cx="782" cy="420" r="7"/><circle cx="782" cy="460" r="7"/>
+  </g>
+
+  <!-- Fios para a tela -->
+  <g stroke-width="6" fill="none" stroke-linecap="round">
+    <line x1="285" y1="140" x2="775" y2="140" stroke="#d32f2f"/>
+    <line x1="285" y1="180" x2="775" y2="180" stroke="#111"/>
+    <line x1="285" y1="220" x2="775" y2="220" stroke="#1e88e5"/>
+    <line x1="285" y1="260" x2="775" y2="260" stroke="#fbc02d"/>
+    <line x1="285" y1="300" x2="775" y2="300" stroke="#43a047"/>
+    <line x1="285" y1="340" x2="775" y2="340" stroke="#9e9e9e"/>
+    <line x1="285" y1="380" x2="775" y2="380" stroke="#fb8c00"/>
+    <line x1="285" y1="420" x2="775" y2="420" stroke="#8e24aa"/>
+    <line x1="285" y1="460" x2="775" y2="460" stroke="#6d4c41"/>
+  </g>
+  <g font-size="15" font-weight="bold" fill="#222">
+    <text x="520" y="132" text-anchor="middle">① 3V3 → VCC</text>
+    <text x="520" y="172" text-anchor="middle">② G → GND</text>
+    <text x="520" y="212" text-anchor="middle">③ 5 → SDA</text>
+    <text x="520" y="252" text-anchor="middle">④ 6 → SCL</text>
+    <text x="520" y="292" text-anchor="middle">⑤ 20 → TRA</text>
+    <text x="520" y="332" text-anchor="middle">⑥ 21 → TRB</text>
+    <text x="520" y="372" text-anchor="middle">⑦ 8 → PSH</text>
+    <text x="520" y="412" text-anchor="middle">⑧ 2 → BAK</text>
+    <text x="520" y="452" text-anchor="middle">⑨ 9 → CON</text>
+  </g>
+
+  <!-- Linha do GND compartilhado (vertical) -->
+  <line x1="330" y1="180" x2="330" y2="720" stroke="#111" stroke-width="6"/>
+  <circle cx="330" cy="180" r="6" fill="#111"/>
+  <text x="340" y="740" font-size="14" fill="#111">⑭ GND (fileira azul/negativa da protoboard)</text>
+
+  <!-- LED: pino 7 -> 330R -> cor 1 ; pino 10 -> 330R -> cor 2 ; comum -> GND -->
+  <line x1="285" y1="530" x2="430" y2="530" stroke="#e53935" stroke-width="6"/>
+  <rect x="430" y="518" width="80" height="24" rx="6" fill="#d7c29e" stroke="#7a5c2e"/>
+  <text x="470" y="535" font-size="13" text-anchor="middle" font-weight="bold">330R</text>
+  <line x1="510" y1="530" x2="640" y2="530" stroke="#e53935" stroke-width="6"/>
+
+  <line x1="285" y1="580" x2="430" y2="580" stroke="#2e7d32" stroke-width="6"/>
+  <rect x="430" y="568" width="80" height="24" rx="6" fill="#d7c29e" stroke="#7a5c2e"/>
+  <text x="470" y="585" font-size="13" text-anchor="middle" font-weight="bold">330R</text>
+  <line x1="510" y1="580" x2="640" y2="580" stroke="#2e7d32" stroke-width="6"/>
+
+  <circle cx="700" cy="555" r="38" fill="#f5f5f5" stroke="#999" stroke-width="3"/>
+  <text x="700" y="552" font-size="13" text-anchor="middle" font-weight="bold">LED</text>
+  <text x="700" y="568" font-size="12" text-anchor="middle">bicolor</text>
+  <line x1="640" y1="530" x2="665" y2="540" stroke="#e53935" stroke-width="6"/>
+  <line x1="640" y1="580" x2="665" y2="570" stroke="#2e7d32" stroke-width="6"/>
+  <path d="M700 593 L700 620 L330 620" stroke="#111" stroke-width="6" fill="none"/>
+  <text x="365" y="512" font-size="14" font-weight="bold">⑩ 7 → resistor → LED cor 1 (furo 1)</text>
+  <text x="365" y="610" font-size="14" font-weight="bold">⑪ 10 → resistor → LED cor 2 (furo 3)</text>
+  <text x="712" y="612" font-size="13">⑫ perna comum (furo 2) → GND</text>
+
+  <!-- Buzzer: pino 0 -> 100R -> buzzer + ; buzzer - -> GND -->
+  <line x1="285" y1="640" x2="430" y2="640" stroke="#c62828" stroke-width="6"/>
+  <rect x="430" y="628" width="80" height="24" rx="6" fill="#d7c29e" stroke="#7a5c2e"/>
+  <text x="470" y="645" font-size="13" text-anchor="middle" font-weight="bold">100R</text>
+  <line x1="510" y1="640" x2="640" y2="640" stroke="#c62828" stroke-width="6"/>
+  <circle cx="690" cy="680" r="34" fill="#222"/>
+  <circle cx="690" cy="680" r="5" fill="#666"/>
+  <text x="740" y="684" font-size="14" font-weight="bold">Buzzer</text>
+  <line x1="640" y1="640" x2="670" y2="655" stroke="#c62828" stroke-width="6"/>
+  <path d="M665 705 L665 720 L330 720" stroke="#111" stroke-width="6" fill="none"/>
+  <text x="365" y="666" font-size="14" font-weight="bold">⑬ 0 → resistor → fio vermelho do buzzer</text>
+  <text x="740" y="704" font-size="13">fio preto → GND</text>
+</svg>

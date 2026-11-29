@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Prévia: versões da tela inicial</title>
+<link rel="stylesheet" href="previa.css"></head><body>
+<h1>📟 Tela inicial: 7 versões</h1>
+<p class="n">Desenhadas em <b>128×64 pixels reais</b>, com <b>as mesmas fontes do firmware</b> (U8g2), ampliadas 3×. O que você vê aqui é o que aparece no módulo. Abrindo o arquivo no navegador, as animações rodam. A barra de status é igual em todas: Wi-Fi, celulares conectados e bateria interna do aparelho.</p>
+<div class="grid" id="g"></div>
+<script src="fontes-u8g2.js"></script><script src="oled.js"></script>
+<script>
+montar([
+ {t: "A · Bateria grande", d: "Bateria de 5 gomos (um por célula) que enche ao encaixar; o último gomo pisca devagar. Tensão e status embaixo, na largura toda.",
+  f(o, t) { o.barraStatus(t);
+    const n = 5, lit = Math.round(B.carga / 100 * n), p = entrada(t);
+    o.arred(2, 14, 85, 29, 4, false); o.ret(87, 22, 4, 13);
+    for (let i = 0; i < n; i++) { const on = i < Math.ceil(lit * p) && !(i === lit - 1 && ciclo(t, 1400) > .7);
+      if (on) o.ret(5 + i * 16, 17, 14, 23); else o.moldura(5 + i * 16, 17, 14, 23); }
+    o.txt(Math.round(B.carga * p) + "%", 110, 37, "logisoso16", "c");
+    o.ret(0, 46, 128, 1);
+    o.txt(B.v.toFixed(2) + "V", 1, 62, "helvB12");
+    o.txt(B.cargas + "c", 84, 61, "6x10", "c");
+    o.badge("OK", 115, 50);
+  }},
+ {t: "B · Painel de 4 blocos", d: "Quatro quadros com título em faixa e valor centralizado. Lê-se de relance; os números sobem do zero ao encaixar.",
+  f(o, t) { o.barraStatus(t); const p = entrada(t);
+    const q = [["bateria", "TENSAO", (B.v * p).toFixed(2) + "V"], ["relogio", "CARGAS", String(Math.round(B.cargas * p))],
+               ["coracao", "SAUDE", Math.round(B.saude * p) + "%"], ["check", B.modelo, "OK"]];
+    q.forEach(([ic, tit, val], i) => { const x = (i % 2) * 65, y = 12 + Math.floor(i / 2) * 26;
+      o.arred(x, y, 63, 25, 3, false); o.ret(x, y, 63, 10); o.cor(false); o.txt(tit, x + 31, y + 8, "5x8", "c"); o.cor(true);
+      o.txt(val, x + 31, y + 23, "helvB10", "c"); });
+  }},
+ {t: "C · Medidor", d: "Arco que enche conforme a carga, como um velocímetro, subindo ao encaixar. Tensão no centro, modelo e status nos cantos.",
+  f(o, t) { o.barraStatus(t); const p = entrada(t, 1500), cx = 64, cy = 64, r = 41;
+    o.arco(cx, cy, r, 1, Math.PI, 2 * Math.PI); o.arco(cx, cy, r - 9, 1, Math.PI, 2 * Math.PI);
+    o.arco(cx, cy, r - 4.5, 7, Math.PI, Math.PI + Math.PI * B.carga / 100 * p);
+    o.txt(Math.round(B.carga * p) + "%", cx, 49, "helvB10", "c"); o.txt(B.v.toFixed(2) + "V", cx, 62, "helvB08", "c");
+    o.txt(B.modelo, 0, 21, "5x8"); o.badge("OK", 117, 13);
+    o.txt(B.cargas + "c", 0, 63, "5x8"); o.txt(B.tc.toFixed(0) + "°C", 127, 63, "5x8", "r");
+  }},
+ {t: "D · Células ao vivo", d: "Tensão grande à esquerda; à direita as 5 células em pé, enchendo em onda. Se uma ficar desequilibrada, ela pisca.",
+  f(o, t) { o.barraStatus(t);
+    o.txt(B.modelo, 1, 22, "helvB08"); const w = o.txt(B.v.toFixed(2), 1, 41, "logisoso16"); o.txt("V", 3 + w, 41, "helvB08");
+    o.badge("OK  " + B.carga + "%", 31, 44); o.txt(B.cargas + " cargas", 1, 64, "5x8");
+    B.cel.forEach((v, i) => { const x = 68 + i * 12, top = 13, h = 51, pi = ease(((t % 6000) - i * 120) / 900);
+      o.arred(x, top, 10, h, 2, false); const fh = Math.round((h - 4) * (v - 3.0) / 1.2 * pi); o.ret(x + 2, top + h - 2 - fh, 6, fh);
+      });
+  }},
+ {t: "E · Minimalista", d: "Só o essencial, bem grande e centralizado. O visto é desenhado ao encaixar. Os detalhes ficam a um giro do botão.",
+  f(o, t) { o.barraStatus(t); const p = entrada(t, 900);
+    o.txt(B.modelo, 64, 22, "helvB08", "c");
+    const w = o.larg("OK", "logisoso24"), x0 = 64 - (w + 22) / 2;
+    o.c.lineWidth = 3; o.c.beginPath(); const P = [[x0, 37], [x0 + 6, 44], [x0 + 16, 27]];
+    o.c.moveTo(...P[0]); const a = Math.min(1, p * 2), b = Math.max(0, p * 2 - 1);
+    o.c.lineTo(P[0][0] + (P[1][0] - P[0][0]) * a, P[0][1] + (P[1][1] - P[0][1]) * a);
+    if (b > 0) o.c.lineTo(P[1][0] + (P[2][0] - P[1][0]) * b, P[1][1] + (P[2][1] - P[1][1]) * b); o.c.stroke();
+    o.txt("OK", x0 + 22, 49, "logisoso24");
+    o.txt(`${B.v.toFixed(2)}V  ${B.carga}%  ${B.cargas}c`, 64, 63, "6x10", "c");
+  }},
+ {t: "F · Estilo celular  ✓ escolhida", d: "Tensão enorme, bateria com % ao lado e uma faixa embaixo dizendo o que cada botão faz.",
+  f(o, t) { o.barraStatus(t);
+    const w = o.txt(B.v.toFixed(2), 1, 37, "logisoso22"); o.txt("V", 3 + w, 37, "helvB10");
+    o.arred(94, 15, 29, 14, 2, false); o.ret(123, 19, 3, 6); o.ret(96, 17, Math.round(25 * B.carga / 100 * entrada(t)), 10);
+    o.txt(B.carga + "%", 109, 39, "helvB08", "c");
+    o.txt(`${B.modelo}  ${B.cargas} cargas  ${B.tc.toFixed(0)}°C`, 64, 49, "5x8", "c");
+    [["MENU", 21], ["GIRE", 64], ["LER", 107]].forEach(([s, cx]) => { o.arred(cx - 20, 52, 40, 12, 3, true); o.cor(false); o.txt(s, cx, 62, "helvB08", "c"); o.cor(true); });
+  }},
+ {t: "G · Saúde em destaque", d: "Anel da saúde à esquerda, com o número exatamente no centro, girando até o valor ao encaixar. Lista com ícones ao lado.",
+  f(o, t) { o.barraStatus(t); const p = entrada(t, 1500), cx = 25, cy = 38, r = 24;
+    o.arco(cx, cy, r, 1, 0, 2 * Math.PI); o.arco(cx, cy, r - 8, 1, 0, 2 * Math.PI);
+    o.arco(cx, cy, r - 4, 7, -Math.PI / 2, -Math.PI / 2 + 2 * Math.PI * B.saude / 100 * p);
+    o.txt(String(Math.round(B.saude * p)), cx, cy + 6, "helvB12", "c");
+    [["bateria", B.v.toFixed(2) + "V"], ["relogio", B.cargas + " cargas"], ["termo", B.tc.toFixed(0) + "°C"]].forEach(([ic, s], i) => {
+      o.icone(ic, 55, 13 + i * 13); o.txt(s, 70, 23 + i * 13, "helvB08"); });
+    o.badge(B.modelo + "  OK", 91, 52);
+  }},
+], "g");
+</script></body></html>

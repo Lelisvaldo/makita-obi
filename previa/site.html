@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prévia: site do Makita OBI</title>
+<style>
+:root{--bg:#0f0623;--side:#120a33;--card:#150a35;--line:#2f1a67;--sel:#26145c;--txt:#f6f3ff;--mut:#a99bd8;--cy:#01ced3;--ye:#ffd24d;--gr:#3ddc97;--rd:#ff6b7a;--or:#ff9630;--pk:#ff1bca}
+*{box-sizing:border-box}body{margin:0;background:#090316;color:var(--txt);font-family:"Open Sans",Segoe UI,system-ui,sans-serif;padding:22px}
+h1{color:var(--ye);font-size:26px;margin:0 0 4px}.n{color:var(--mut);font-size:14px;margin:0 0 16px}
+h2.sec{color:var(--cy);font-size:19px;margin:28px 0 8px}
+/* ---------- app ---------- */
+.app{display:flex;background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;width:1280px;min-height:900px}
+.side{width:250px;background:var(--side);border-right:1px solid var(--line);padding:14px 10px;display:flex;flex-direction:column;gap:2px;font-size:15px}
+.logo{display:flex;align-items:center;gap:10px;padding:4px 8px 16px}.logo i{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--or),var(--pk));display:grid;place-items:center;font-style:normal;font-size:18px}
+.logo b{font-size:17px}.logo b span{color:var(--cy)}.logo small{display:block;color:var(--mut);font-size:11px}
+.gp{font-size:11px;letter-spacing:.08em;color:#8f86d9;padding:12px 10px 4px}
+.si{display:flex;gap:12px;align-items:center;padding:10px;border-radius:9px}.si.on{background:var(--sel);color:var(--ye)}
+.si .ic{width:22px;text-align:center}
+.wifi{margin-top:auto;border-top:1px solid var(--line);padding:12px 8px 2px;font-size:13px;color:var(--mut)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--gr);margin-right:6px;box-shadow:0 0 8px var(--gr)}
+.main{flex:1;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:14px;padding:14px 24px;border-bottom:1px solid var(--line);font-size:15px}
+.top .sp{flex:1}.pill{background:#1c0d46;border:1px solid var(--line);border-radius:20px;padding:6px 12px;font-size:13px;color:var(--mut)}
+.btn{background:linear-gradient(135deg,var(--or),var(--pk));color:#fff;font-weight:700;border-radius:10px;padding:10px 16px;font-size:14px;border:0}
+.btn.sec{background:#1c0d46;border:1px solid var(--line);color:var(--cy)}.btn.red{background:var(--rd);color:#2a0710}
+.content{padding:22px 24px;display:flex;flex-direction:column;gap:16px}
+.hd{display:flex;align-items:center;gap:14px}.hd .ic{width:48px;height:48px;border-radius:12px;background:#2a1a10;display:grid;place-items:center;font-size:24px}
+.hd h3{margin:0;font-size:26px;color:var(--ye);font-weight:600}.hd p{margin:2px 0 0;color:var(--mut);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h4{margin:0 0 12px;font-size:16px;display:flex;align-items:center;gap:8px}
+.row{display:flex;gap:16px}.row>*{flex:1}
+.kpi .v{font-size:30px;font-weight:700}.kpi .l{color:var(--mut);font-size:13px}
+.ok{color:var(--gr)}.badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:13px;font-weight:700}
+.badge.ok{background:#3ddc9722;color:var(--gr);border:1px solid #3ddc9766}
+.cells{display:flex;gap:12px;align-items:flex-end;height:170px}
+.cell{flex:1;height:100%;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px}
+.cell .tb{width:100%;flex:1;background:#1c0d46;border:1px solid var(--line);border-radius:10px;display:flex;align-items:flex-end;overflow:hidden}
+.cell .tb i{display:block;width:100%;background:linear-gradient(0deg,var(--cy),#7af3f5);border-radius:8px}
+.cell b{font-size:15px}
+.ring{width:120px;height:120px;border-radius:50%;background:conic-gradient(var(--gr) 0 94%,#1c0d46 0);display:grid;place-items:center}
+.ring div{width:94px;height:94px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:26px;font-weight:700}
+dl{display:grid;grid-template-columns:auto 1fr;gap:9px 18px;margin:0;font-size:15px}dt{color:var(--mut)}dd{margin:0;font-weight:600}
+.log{background:#07021a;border:1px solid var(--line);border-radius:10px;padding:14px;font-family:Consolas,monospace;font-size:15px;line-height:1.6;height:170px;overflow:auto}
+.log .t{color:#6f66a8}.log .g{color:var(--gr)}.log .c{color:var(--cy)}.log .y{color:var(--ye)}
+.f{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--mut)}
+.f input{background:#0c0420;border:1px solid var(--line);border-radius:10px;padding:11px 12px;color:var(--txt);font-size:15px}
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tool{background:#1c0d46;border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14px}.tool b{display:block;font-size:15px;margin:6px 0 4px}.tool small{color:var(--mut)}
+.tool.w{border-color:#ff6b7a66}
+/* ---------- celular ---------- */
+.phones{display:flex;gap:26px;flex-wrap:wrap}
+.phone{width:390px;border:10px solid #222;border-radius:38px;background:var(--bg);overflow:hidden;height:760px;display:flex;flex-direction:column}
+.phone .top{padding:12px 16px}.phone .content{padding:14px;gap:12px;overflow:hidden}
+.phone .row{flex-wrap:wrap;gap:10px}.phone .kpi .v{font-size:24px}.phone .cells{height:130px}
+.tabs{margin-top:auto;display:flex;border-top:1px solid var(--line);background:var(--side)}
+.tabs div{flex:1;text-align:center;padding:9px 0 12px;font-size:11px;color:var(--mut)}.tabs div span{display:block;font-size:19px}.tabs .on{color:var(--ye)}
+</style></head><body>
+<h1>🌐 Makita OBI: prévia do site</h1>
+<p class="n">Mesmo visual do File Explorer (Files-Lab). Abre em <b>http://192.168.4.1</b> no PC e no celular, e faz tudo o que o menu do aparelho faz. Dados de exemplo da sua BL1830B.</p>
+
+<h2 class="sec">1. No PC</h2>
+<div class="app">
+ <div class="side">
+  <div class="logo"><i>🔋</i><div><b>Makita <span>OBI</span></b><small>18V LXT · v1.0</small></div></div>
+  <div class="gp">BATERIA</div>
+  <div class="si on"><span class="ic">📊</span>Painel</div>
+  <div class="si"><span class="ic">🔋</span>Células</div>
+  <div class="si"><span class="ic">🧾</span>Detalhes</div>
+  <div class="si"><span class="ic">📜</span>Histórico</div>
+  <div class="gp">FERRAMENTAS</div>
+  <div class="si"><span class="ic">💾</span>Backup</div>
+  <div class="si"><span class="ic">🔓</span>Destravar</div>
+  <div class="si"><span class="ic">🧹</span>Zerar contadores</div>
+  <div class="gp">SISTEMA</div>
+  <div class="si"><span class="ic">📶</span>Wi-Fi</div>
+  <div class="si"><span class="ic">⚙️</span>Configurações</div>
+  <div class="si"><span class="ic">🐞</span>Debug</div>
+  <div class="wifi"><span class="dot"></span>OpenBatteryInfo · 192.168.4.1<br>1 aparelho conectado</div>
+ </div>
+ <div class="main">
+  <div class="top"><span>☰</span><span>Painel</span><span class="sp"></span><span class="pill">🔄 leitura automática · 3 s</span><button class="btn">Ler agora</button></div>
+  <div class="content">
+   <div class="hd"><div class="ic">🔋</div><div><h3>BL1830B <span class="badge ok">OK · destravada</span></h3><p>Lida agora há 2 s · fabricada em 04/12/2020</p></div></div>
+   <div class="row">
+    <div class="card kpi"><div class="l">Tensão</div><div class="v">19,27 V</div><div class="l">5 células · 3,85 V média</div></div>
+    <div class="card kpi"><div class="l">Cargas</div><div class="v">36</div><div class="l">ciclos registrados</div></div>
+    <div class="card kpi"><div class="l">Capacidade</div><div class="v">3,0 Ah</div><div class="l">nominal</div></div>
+    <div class="card kpi"><div class="l">Temperatura</div><div class="v">30 °C</div><div class="l">MOSFET 30,4 °C</div></div>
+   </div>
+   <div class="row">
+    <div class="card" style="flex:2"><h4>🔋 Células <span class="badge ok" style="margin-left:auto">diferença 2 mV</span></h4>
+     <div class="cells">
+      <div class="cell"><div class="tb"><i style="height:71%"></i></div><b>3,852</b>C1</div>
+      <div class="cell"><div class="tb"><i style="height:71%"></i></div><b>3,853</b>C2</div>
+      <div class="cell"><div class="tb"><i style="height:71%"></i></div><b>3,855</b>C3</div>
+      <div class="cell"><div class="tb"><i style="height:71%"></i></div><b>3,854</b>C4</div>
+      <div class="cell"><div class="tb"><i style="height:71%"></i></div><b>3,855</b>C5</div>
+     </div></div>
+    <div class="card" style="display:flex;flex-direction:column;align-items:center;gap:10px"><h4 style="align-self:flex-start">❤️ Saúde</h4><div class="ring"><div>94%</div></div><span style="color:var(--mut);font-size:13px">cargas baixas · células equilibradas</span></div>
+    <div class="card"><h4>🧾 Detalhes</h4><dl><dt>Chip</dt><dd>tipo 0 (gravável)</dd><dt>ROM ID</dt><dd>14 0C 04 …</dd><dt>Erro</dt><dd class="ok">0 · nenhum</dd><dt>Trava</dt><dd class="ok">não</dd></dl></div>
+   </div>
+   <div class="card"><h4>🛠️ Ferramentas</h4><div class="tools">
+     <div class="tool">💾<b>Backup</b><small>Salvar a memória da bateria e baixar o arquivo</small></div>
+     <div class="tool w">🔓<b>Destravar</b><small>Apaga o erro que bloqueia. Grava na bateria</small></div>
+     <div class="tool w">🧹<b>Zerar contadores</b><small>Backup automático + confirmação dupla</small></div>
+     <div class="tool">💡<b>LEDs da bateria</b><small>Acender / apagar para teste</small></div></div></div>
+   <div class="card"><h4>🐞 Debug <span style="margin-left:auto;font-size:13px;color:var(--mut)">letra maior · copiar · limpar</span></h4>
+    <div class="log"><span class="t">[04:28:47]</span> Interface pronta · 192.168.4.1<br><span class="t">[04:28:52]</span> <span class="c">Lendo bateria…</span> presença ok<br><span class="t">[04:28:53]</span> <span class="g">Leitura ok (2 leituras iguais)</span> · BL1830B · 36 cargas<br><span class="t">[04:28:53]</span> Células 3,852 / 3,853 / 3,855 / 3,854 / 3,855 V<br><span class="t">[04:28:56]</span> <span class="y">Wi-Fi: 1 aparelho conectado</span></div></div>
+  </div>
+ </div>
+</div>
+
+<h2 class="sec">2. No celular</h2>
+<p class="n">Menu vira barra de abas embaixo. Mesmas telas, uma coluna.</p>
+<div class="phones">
+ <div class="phone">
+  <div class="top"><b style="color:var(--ye)">🔋 BL1830B</b><span class="sp"></span><span class="badge ok">OK</span></div>
+  <div class="content">
+   <div class="row"><div class="card kpi" style="flex:1 1 45%"><div class="l">Tensão</div><div class="v">19,27 V</div></div><div class="card kpi" style="flex:1 1 45%"><div class="l">Cargas</div><div class="v">36</div></div>
+   <div class="card kpi" style="flex:1 1 45%"><div class="l">Saúde</div><div class="v ok">94%</div></div><div class="card kpi" style="flex:1 1 45%"><div class="l">Temp.</div><div class="v">30 °C</div></div></div>
+   <div class="card"><h4>🔋 Células · dif 2 mV</h4><div class="cells">
+      <div class="cell"><div class="tb"><i style="height:71%"></i></div><b>3,852</b></div><div class="cell"><div class="tb"><i style="height:71%"></i></div><b>3,853</b></div>
+      <div class="cell"><div class="tb"><i style="height:71%"></i></div><b>3,855</b></div><div class="cell"><div class="tb"><i style="height:71%"></i></div><b>3,854</b></div>
+      <div class="cell"><div class="tb"><i style="height:71%"></i></div><b>3,855</b></div></div></div>
+   <button class="btn" style="width:100%;padding:14px;font-size:16px">Ler agora</button>
+  </div>
+  <div class="tabs"><div class="on"><span>📊</span>Painel</div><div><span>📜</span>Histórico</div><div><span>🛠️</span>Ferram.</div><div><span>📶</span>Wi-Fi</div><div><span>⚙️</span>Config.</div></div>
+ </div>
+ <div class="phone">
+  <div class="top"><b style="color:var(--ye)">📶 Wi-Fi</b><span class="sp"></span><span class="dot"></span><span style="font-size:13px;color:var(--mut)">ligado</span></div>
+  <div class="content">
+   <div class="card"><h4>Rede do aparelho</h4>
+    <div class="f">Nome da rede<input value="OpenBatteryInfo"></div><br>
+    <div class="f">Senha (mín. 8)<input value="••••••••"></div><br>
+    <div class="f">Endereço IP<input value="192.168.4.1"></div><br>
+    <button class="btn" style="width:100%">Salvar e reiniciar o Wi-Fi</button></div>
+   <div class="card" style="display:flex;gap:14px;align-items:center"><div style="width:90px;height:90px;border-radius:8px;background:repeating-conic-gradient(#fff 0 25%,#000 0 50%) 0 0/15px 15px;flex:none"></div><div style="font-size:14px;color:var(--mut)">QR code para outro celular conectar sem digitar a senha</div></div>
+  </div>
+  <div class="tabs"><div><span>📊</span>Painel</div><div><span>📜</span>Histórico</div><div><span>🛠️</span>Ferram.</div><div class="on"><span>📶</span>Wi-Fi</div><div><span>⚙️</span>Config.</div></div>
+ </div>
+ <div class="phone">
+  <div class="top"><b style="color:var(--ye)">🧹 Zerar contadores</b></div>
+  <div class="content">
+   <div class="card"><h4>Passo 1 · Backup</h4><span class="ok">✓ Backup #04 salvo</span> <span style="color:var(--mut);font-size:13px">· 29/11 04:31</span><br><br><button class="btn sec" style="width:100%">⬇️ Baixar backup (.bin)</button></div>
+   <div class="card"><h4>Passo 2 · O que vai mudar</h4><dl><dt>Cargas</dt><dd>36 → 0</dd><dt>Sobrecarga</dt><dd>2 → 0</dd><dt>Descarga</dt><dd>0 → 0</dd><dt>Chip</dt><dd class="ok">tipo 0: pode</dd></dl></div>
+   <div class="card" style="border-color:#ff6b7a66"><h4 style="color:var(--rd)">⚠️ Grava na bateria</h4><span style="font-size:14px;color:var(--mut)">Segure o botão por 3 s. A data de fabricação não muda.</span><br><br><button class="btn red" style="width:100%;padding:14px">Segure para zerar</button></div>
+  </div>
+  <div class="tabs"><div><span>📊</span>Painel</div><div><span>📜</span>Histórico</div><div class="on"><span>🛠️</span>Ferram.</div><div><span>📶</span>Wi-Fi</div><div><span>⚙️</span>Config.</div></div>
+ </div>
+</div>
+</body></html>

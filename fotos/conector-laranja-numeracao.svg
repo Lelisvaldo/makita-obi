@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="640" fill="#ffffff"/>
+  <text x="450" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#222">Conector laranja: numeração dos contatos</text>
+  <text x="450" y="64" font-size="15" text-anchor="middle" fill="#555">Segure assim: contatos virados para você e fios para cima (igual à sua 2ª foto)</text>
+
+  <!-- fios para cima -->
+  <g stroke="#f9a825" stroke-width="10" stroke-linecap="round">
+    <line x1="292" y1="250" x2="270" y2="100"/>
+    <line x1="352" y1="250" x2="340" y2="100"/>
+    <line x1="412" y1="250" x2="410" y2="100"/>
+    <line x1="472" y1="250" x2="480" y2="100"/>
+    <line x1="532" y1="250" x2="550" y2="100"/>
+    <line x1="592" y1="250" x2="620" y2="100"/>
+  </g>
+  <g font-size="15" font-weight="bold" fill="#222" text-anchor="middle">
+    <text x="270" y="92">fio 1</text><text x="340" y="92">fio 2</text><text x="410" y="92">fio 3</text>
+    <text x="480" y="92">fio 4</text><text x="550" y="92">fio 5</text><text x="620" y="92">fio 6</text>
+  </g>
+
+  <!-- corpo do conector -->
+  <rect x="230" y="250" width="470" height="90" rx="6" fill="#ff8a3d" stroke="#bf360c" stroke-width="3"/>
+  <rect x="210" y="335" width="510" height="40" rx="6" fill="#ff8a3d" stroke="#bf360c" stroke-width="3"/>
+  <rect x="215" y="375" width="500" height="120" rx="8" fill="#ff8a3d" stroke="#bf360c" stroke-width="3"/>
+  <!-- abertura -->
+  <rect x="245" y="395" width="440" height="70" rx="4" fill="#5d2e0e"/>
+  <!-- contatos 1..6 + vazio -->
+  <g>
+    <rect x="270" y="405" width="44" height="50" rx="4" fill="#d7ccc8" stroke="#6d4c41"/>
+    <rect x="330" y="405" width="44" height="50" rx="4" fill="#d7ccc8" stroke="#6d4c41"/>
+    <rect x="390" y="405" width="44" height="50" rx="4" fill="#d7ccc8" stroke="#6d4c41"/>
+    <rect x="450" y="405" width="44" height="50" rx="4" fill="#d7ccc8" stroke="#6d4c41"/>
+    <rect x="510" y="405" width="44" height="50" rx="4" fill="#d7ccc8" stroke="#6d4c41"/>
+    <rect x="570" y="405" width="44" height="50" rx="4" fill="#d7ccc8" stroke="#6d4c41"/>
+    <rect x="630" y="405" width="44" height="50" rx="4" fill="#ffffff" stroke="#999" stroke-dasharray="5 4"/>
+  </g>
+  <g font-size="22" font-weight="bold" fill="#222" text-anchor="middle">
+    <text x="292" y="438">1</text><text x="352" y="438">2</text><text x="412" y="438">3</text>
+    <text x="472" y="438">4</text><text x="532" y="438">5</text><text x="592" y="438">6</text>
+  </g>
+  <text x="652" y="436" font-size="13" text-anchor="middle" fill="#777">vazio</text>
+
+  <!-- marcas laterais -->
+  <rect x="188" y="385" width="26" height="100" rx="6" fill="#ffffff" stroke="#222" stroke-width="3"/>
+  <rect x="716" y="385" width="26" height="100" rx="6" fill="#111" stroke="#222" stroke-width="3"/>
+  <g font-size="18" font-weight="bold" text-anchor="middle">
+    <text x="130" y="430" fill="#222">⚪ BRANCO</text>
+    <text x="130" y="452" font-size="14" fill="#555">lado do contato 1</text>
+    <text x="800" y="430" fill="#111">⚫ PRETO</text>
+    <text x="800" y="452" font-size="14" fill="#555">lado da posição vazia</text>
+  </g>
+
+  <rect x="60" y="530" width="780" height="80" rx="10" fill="#fff3e0" stroke="#ffb74d"/>
+  <text x="450" y="562" font-size="16" text-anchor="middle" fill="#222">Contato 1 = o que fica junto da marca branca. Contato 6 = o último com metal, junto do vazio.</text>
+  <text x="450" y="588" font-size="16" text-anchor="middle" fill="#222">Qual contato é DATA e qual é ENABLE eu confirmo pela foto da bateria.</text>
+</svg>

@@ -1,0 +1,13 @@
+# Builds do PlatformIO (recriados ao compilar)
+.pio/
+.vscode/
+# Credenciais locais
+**/src/secrets.h
+# Temporários
+*.bak
+*.tmp
+Thumbs.db
+# Arquivos pessoais e de terceiros (só na cópia local)
+privado/
+# Gerado por previa/gerar-fontes.py a partir da biblioteca U8g2
+previa/fontes-u8g2.js

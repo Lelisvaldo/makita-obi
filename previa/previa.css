@@ -1,0 +1,11 @@
+body{margin:0;background:#0f0623;color:#f6f3ff;font-family:"Open Sans",Segoe UI,system-ui,sans-serif;padding:24px}
+h1{color:#ffd24d;font-size:26px;margin:0 0 4px}h2{color:#01ced3;font-size:19px;margin:30px 0 8px}
+.n{color:#a99bd8;font-size:14px;margin:0 0 18px;max-width:1250px}
+.grid{display:grid;grid-template-columns:repeat(3,410px);gap:18px}
+.card{background:#150a35;border:1px solid #2f1a67;border-radius:14px;padding:14px}
+.card b{display:block;font-size:17px;color:#01ced3;margin-bottom:2px}
+.card small{color:#a99bd8;font-size:13px;display:block;min-height:54px;margin-bottom:10px;line-height:1.4}
+.tela{background:#111;border-radius:6px;padding:6px;width:fit-content;margin:auto}
+.tela canvas{display:block;width:384px;height:192px;image-rendering:pixelated}
+.tree{background:#150a35;border:1px solid #2f1a67;border-radius:14px;padding:16px 22px;font-family:Consolas,monospace;font-size:14.5px;line-height:1.55;white-space:pre;overflow-x:auto;max-width:1250px}
+.tree .c{color:#01ced3}.tree .y{color:#ffd24d}.tree .r{color:#ff6b7a}.tree .m{color:#a99bd8}
