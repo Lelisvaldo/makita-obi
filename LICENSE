@@ -1,12 +1,7 @@
 MIT License
 
-Copyright (c) 2026 Lelisvaldo (Makita OBI)
-
-Portions copyright (c) 2025 Jem (obi-esp32, https://github.com/appositeit/obi-esp32),
-based on Open Battery Information by Martin Jansson
-(https://github.com/mnh-jansson/open-battery-information), both MIT licensed.
-The MakitaOneWire library is derived from the OneWire library by Paul Stoffregen
-and contributors; see firmware-obi-esp32/lib/MakitaOneWire for its notices.
+Copyright (c) 2026 Lelisvaldo
+Copyright (c) 2025 Jem (obi-esp32)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
