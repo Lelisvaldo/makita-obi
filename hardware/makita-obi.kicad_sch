@@ -1,0 +1,5096 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (generator_version "9.0")
+  (uuid "cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2")
+  (paper "A3")
+  (title_block
+    (title "Makita OBI - placa v1")
+    (date "2026-11-29")
+    (rev "0.1")
+    (company "github.com/Lelisvaldo/makita-obi")
+    (comment 1 "Gerado por hardware/tools/gerar_esquema.py - nao edite a mao")
+    (comment 2 "Licenca MIT"))
+  (lib_symbols
+    (symbol "MakitaOBI:Makita_LXT"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Makita_LXT"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 -10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" ""
+        (at 0 -12.7 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "Makita_LXT_0_1"
+        (rectangle
+          (start -6.35 6.35)
+          (end 6.35 -6.35)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "Makita_LXT_1_1"
+        (pin passive line
+          (at -8.89 3.81 0)
+          (length 2.54)
+          (name "B+"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -8.89 1.27 0)
+          (length 2.54)
+          (name "DATA"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -8.89 -1.27 0)
+          (length 2.54)
+          (name "ENABLE"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -8.89 -3.81 0)
+          (length 2.54)
+          (name "B-"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:Polyfuse_Small"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "F"
+        (at -1.905 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Polyfuse_Small"
+        (at 1.905 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 1.27 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "*polyfuse* *PTC*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Polyfuse_Small_0_1"
+        (polyline
+          (pts
+            (xy -1.016 1.27)
+            (xy -1.016 0.762)
+            (xy 1.016 -0.762)
+            (xy 1.016 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -0.508 1.27)
+          (end 0.508 -1.27)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0 -2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Polyfuse_Small_1_1"
+        (pin passive line
+          (at 0 2.54 270)
+          (length 0.635)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -2.54 90)
+          (length 0.635)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Diode:SS34"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "SS34"
+        (at 0 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "Diode_SMD:D_SMA"
+        (at 0 -4.445 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "40V 3A Schottky Diode, SMA"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "diode Schottky"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "D*SMA*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "SS34_0_1"
+        (polyline
+          (pts
+            (xy -1.905 0.635)
+            (xy -1.905 1.27)
+            (xy -1.27 1.27)
+            (xy -1.27 -1.27)
+            (xy -0.635 -1.27)
+            (xy -0.635 -0.635))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 1.27)
+            (xy 1.27 -1.27)
+            (xy -1.27 0)
+            (xy 1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 0)
+            (xy -1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "SS34_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Diode:SMAJ24A"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "SMAJ24A"
+        (at 0 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "Diode_SMD:D_SMA"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
+        (at -1.27 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "400W unidirectional Transient Voltage Suppressor, 24.0Vr, SMA(DO-214AC)"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "unidirectional diode TVS voltage suppressor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "D*SMA*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "SMAJ24A_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy -1.27 1.27)
+            (xy -1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 1.27)
+            (xy 1.27 -1.27)
+            (xy -1.27 0)
+            (xy 1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "SMAJ24A_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "A1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "MakitaOBI:Modulo_MP1584"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "M"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Modulo_MP1584"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" ""
+        (at 0 -10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "Modulo_MP1584_0_1"
+        (rectangle
+          (start -7.62 3.81)
+          (end 7.62 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "Modulo_MP1584_1_1"
+        (pin passive line
+          (at -10.16 1.27 0)
+          (length 2.54)
+          (name "IN+"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -10.16 -1.27 0)
+          (length 2.54)
+          (name "IN-"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 10.16 1.27 180)
+          (length 2.54)
+          (name "OUT+"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 10.16 -1.27 180)
+          (length 2.54)
+          (name "OUT-"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Diode:SS14"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "SS14"
+        (at 0 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "Diode_SMD:D_SMA"
+        (at 0 -4.445 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "40V 1A Schottky Diode, SMA"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "diode Schottky"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "D*SMA*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "SS14_0_1"
+        (polyline
+          (pts
+            (xy -1.905 0.635)
+            (xy -1.905 1.27)
+            (xy -1.27 1.27)
+            (xy -1.27 -1.27)
+            (xy -0.635 -1.27)
+            (xy -0.635 -0.635))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 1.27)
+            (xy 1.27 -1.27)
+            (xy -1.27 0)
+            (xy 1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 0)
+            (xy -1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "SS14_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "MakitaOBI:Modulo_TP4056"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "M"
+        (at 0 7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Modulo_TP4056"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 -10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" ""
+        (at 0 -12.7 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "Modulo_TP4056_0_1"
+        (rectangle
+          (start -7.62 6.35)
+          (end 7.62 -6.35)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "Modulo_TP4056_1_1"
+        (pin passive line
+          (at -10.16 3.81 0)
+          (length 2.54)
+          (name "IN+"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -10.16 1.27 0)
+          (length 2.54)
+          (name "IN-"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -10.16 -1.27 0)
+          (length 2.54)
+          (name "B+"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -10.16 -3.81 0)
+          (length 2.54)
+          (name "B-"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 10.16 3.81 180)
+          (length 2.54)
+          (name "OUT+"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 10.16 1.27 180)
+          (length 2.54)
+          (name "OUT-"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "MakitaOBI:Pontos_Bateria"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Pontos_Bateria"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" ""
+        (at 0 -10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "Pontos_Bateria_0_1"
+        (rectangle
+          (start -5.08 3.81)
+          (end 5.08 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "Pontos_Bateria_1_1"
+        (pin passive line
+          (at -7.62 1.27 0)
+          (length 2.54)
+          (name "BAT+"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -7.62 -1.27 0)
+          (length 2.54)
+          (name "BAT-"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Switch:SW_SPDT"
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "SW"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "SW_SPDT"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Switch, single pole double throw"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "SW_SPDT_0_1"
+        (circle
+          (center -2.032 0)
+          (radius 0.4572)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.651 0.254)
+            (xy 1.651 2.286))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 2.032 2.54)
+          (radius 0.4572)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 2.032 -2.54)
+          (radius 0.4572)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "SW_SPDT_1_1"
+        (rectangle
+          (start -3.175 3.81)
+          (end 3.175 -3.81)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type background)))
+        (pin passive line
+          (at 5.08 2.54 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "B"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 5.08 -2.54 180)
+          (length 2.54)
+          (name "C"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "MakitaOBI:Modulo_MAX17048"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "M"
+        (at 0 7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Modulo_MAX17048"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 -10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" ""
+        (at 0 -12.7 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "Modulo_MAX17048_0_1"
+        (rectangle
+          (start -8.89 6.35)
+          (end 8.89 -6.35)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "Modulo_MAX17048_1_1"
+        (pin passive line
+          (at -11.43 3.81 0)
+          (length 2.54)
+          (name "VIN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 1.27 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 11.43 3.81 180)
+          (length 2.54)
+          (name "SCL"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 11.43 1.27 180)
+          (length 2.54)
+          (name "SDA"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 11.43 -1.27 180)
+          (length 2.54)
+          (name "INT"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 11.43 -3.81 180)
+          (length 2.54)
+          (name "QSTART"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Connector_Generic:Conn_01x01"
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J"
+        (at 0 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x01"
+        (at 0 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Conn_01x01_1_1"
+        (rectangle
+          (start -1.27 1.27)
+          (end 1.27 -1.27)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "MakitaOBI:ESP32-C3_SuperMini"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "M"
+        (at 0 12.7 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "ESP32-C3_SuperMini"
+        (at 0 -12.7 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 -15.24 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" ""
+        (at 0 -17.78 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "ESP32-C3_SuperMini_0_1"
+        (rectangle
+          (start -8.89 11.43)
+          (end 8.89 -11.43)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "ESP32-C3_SuperMini_1_1"
+        (pin passive line
+          (at -11.43 8.89 0)
+          (length 2.54)
+          (name "GPIO0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 6.35 0)
+          (length 2.54)
+          (name "GPIO1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 3.81 0)
+          (length 2.54)
+          (name "GPIO2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 1.27 0)
+          (length 2.54)
+          (name "GPIO3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 -1.27 0)
+          (length 2.54)
+          (name "GPIO4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at -11.43 -3.81 0)
+          (length 2.54)
+          (name "3V3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -11.43 -6.35 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 -8.89 0)
+          (length 2.54)
+          (name "5V"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 11.43 8.89 180)
+          (length 2.54)
+          (name "GPIO21"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 11.43 6.35 180)
+          (length 2.54)
+          (name "GPIO20"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 11.43 3.81 180)
+          (length 2.54)
+          (name "GPIO10"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 11.43 1.27 180)
+          (length 2.54)
+          (name "GPIO9"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 11.43 -1.27 180)
+          (length 2.54)
+          (name "GPIO8"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "13"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 11.43 -3.81 180)
+          (length 2.54)
+          (name "GPIO7"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "14"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 11.43 -6.35 180)
+          (length 2.54)
+          (name "GPIO6"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "15"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 11.43 -8.89 180)
+          (length 2.54)
+          (name "GPIO5"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "16"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:R"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:D_TVS"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "D_TVS"
+        (at 0 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Bidirectional transient-voltage-suppression diode"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "diode TVS thyrector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "D_TVS_0_1"
+        (polyline
+          (pts
+            (xy -2.54 1.27)
+            (xy -2.54 -1.27)
+            (xy 2.54 1.27)
+            (xy 2.54 -1.27)
+            (xy -2.54 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.508 1.27)
+            (xy 0 1.27)
+            (xy 0 -1.27)
+            (xy -0.508 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 0)
+            (xy -1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "D_TVS_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "A1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "MakitaOBI:OLED_SH1106_Encoder"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "M"
+        (at 0 13.97 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "OLED_SH1106_Encoder"
+        (at 0 -13.97 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 -16.51 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" ""
+        (at 0 -19.05 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "OLED_SH1106_Encoder_0_1"
+        (rectangle
+          (start -8.89 12.7)
+          (end 8.89 -12.7)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "OLED_SH1106_Encoder_1_1"
+        (pin passive line
+          (at -11.43 10.16 0)
+          (length 2.54)
+          (name "VCC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 7.62 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 5.08 0)
+          (length 2.54)
+          (name "BAK"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 2.54 0)
+          (length 2.54)
+          (name "TRB"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 0 0)
+          (length 2.54)
+          (name "TRA"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 -2.54 0)
+          (length 2.54)
+          (name "PSH"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 -5.08 0)
+          (length 2.54)
+          (name "SCL"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 -7.62 0)
+          (length 2.54)
+          (name "SDA"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -11.43 -10.16 0)
+          (length 2.54)
+          (name "CON"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:LED"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "LED"
+        (at 0 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Light emitting diode"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Sim.Pins" "1=K 2=A"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "LED diode"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "LED_0_1"
+        (polyline
+          (pts
+            (xy -3.048 -0.762)
+            (xy -4.572 -2.286)
+            (xy -3.81 -2.286)
+            (xy -4.572 -2.286)
+            (xy -4.572 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 -0.762)
+            (xy -3.302 -2.286)
+            (xy -2.54 -2.286)
+            (xy -3.302 -2.286)
+            (xy -3.302 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 0)
+            (xy 1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 -1.27)
+            (xy -1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27)
+            (xy -1.27 0)
+            (xy 1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "LED_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Transistor_BJT:MMBT3904"
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "Q"
+        (at 5.08 1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "MMBT3904"
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+        (at 5.08 -1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+            (italic yes))
+          (justify left)))
+      (property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "NPN Transistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "SOT?23*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "MMBT3904_0_1"
+        (polyline
+          (pts
+            (xy -2.54 0)
+            (xy 0.635 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.635 1.905)
+            (xy 0.635 -1.905))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 1.27 0)
+          (radius 2.8194)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "MMBT3904_1_1"
+        (polyline
+          (pts
+            (xy 0.635 0.635)
+            (xy 2.54 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.635 -0.635)
+            (xy 2.54 -2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.778)
+            (xy 1.778 -1.27)
+            (xy 2.286 -2.286)
+            (xy 1.27 -1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (pin input line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "B"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 2.54 -5.08 90)
+          (length 2.54)
+          (name "E"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 2.54 5.08 270)
+          (length 2.54)
+          (name "C"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:Buzzer"
+      (pin_names
+        (offset 0.0254)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "BZ"
+        (at 3.81 1.27 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "Buzzer"
+        (at 3.81 -1.27 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at -0.635 2.54 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at -0.635 2.54 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Buzzer, polarized"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "quartz resonator ceramic"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "*Buzzer*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Buzzer_0_1"
+        (polyline
+          (pts
+            (xy -1.651 1.905)
+            (xy -1.143 1.905))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.397 2.159)
+            (xy -1.397 1.651))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 0 3.175)
+          (mid 3.1612 0)
+          (end 0 -3.175)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 3.175)
+            (xy 0 -3.175))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Buzzer_1_1"
+        (pin passive line
+          (at -2.54 2.54 0)
+          (length 2.54)
+          (name "+"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -2.54 -2.54 0)
+          (length 2.54)
+          (name "-"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Diode:1N4148WS"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "1N4148WS"
+        (at 0 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "Diode_SMD:D_SOD-323"
+        (at 0 -4.445 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "75V 0.15A Fast switching Diode, SOD-323"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "diode"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "D*SOD?323*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "1N4148WS_0_1"
+        (polyline
+          (pts
+            (xy -1.27 1.27)
+            (xy -1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 1.27)
+            (xy 1.27 -1.27)
+            (xy -1.27 0)
+            (xy 1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 0)
+            (xy -1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "1N4148WS_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "power:PWR_FLAG"
+      (power global)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "#FLG"
+        (at 0 1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "PWR_FLAG"
+        (at 0 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Special symbol for telling ERC where power comes from"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "flag power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "PWR_FLAG_0_0"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (symbol "PWR_FLAG_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (embedded_fonts no)))
+  (text "1. Bateria Makita: protecao e step-down MP1584 (modulo, ajustar 5 V antes)"
+    (exclude_from_sim no)
+    (at 25.4 20.32 0)
+    (effects
+      (font
+        (size 2 2)
+        (bold yes))
+      (justify left bottom))
+    (uuid "1d6c0041-d224-50fd-b303-5477d8abbbd0"))
+  (text "2. Bateria interna: modulo TP4056 com protecao (carrega pela Makita ou pelo USB)"
+    (exclude_from_sim no)
+    (at 25.4 86.36 0)
+    (effects
+      (font
+        (size 2 2)
+        (bold yes))
+      (justify left bottom))
+    (uuid "0ddfa18f-0df6-57c2-ac13-cae03288712a"))
+  (text "3. Medidor de carga: modulo MAX17048 (I2C 0x36)"
+    (exclude_from_sim no)
+    (at 190.5 86.36 0)
+    (effects
+      (font
+        (size 2 2)
+        (bold yes))
+      (justify left bottom))
+    (uuid "d5aea19a-0e68-54f9-a768-383131531532"))
+  (text "4. ESP32-C3 SuperMini (modulo) e linhas da Makita"
+    (exclude_from_sim no)
+    (at 190.5 20.32 0)
+    (effects
+      (font
+        (size 2 2)
+        (bold yes))
+      (justify left bottom))
+    (uuid "c83e7999-b668-520e-8548-8a9c945a47f6"))
+  (text "5. Tela OLED com giratorio (modulo, nos pinos), LED e bipe"
+    (exclude_from_sim no)
+    (at 190.5 167.64 0)
+    (effects
+      (font
+        (size 2 2)
+        (bold yes))
+      (justify left bottom))
+    (uuid "741375a1-e7fb-544d-bd70-794c2363e900"))
+  (text "6. Opcional: NTC da bateria interna (fio amarelo) no GPIO1"
+    (exclude_from_sim no)
+    (at 25.4 167.64 0)
+    (effects
+      (font
+        (size 2 2)
+        (bold yes))
+      (justify left bottom))
+    (uuid "23e83f61-af4f-5994-bce9-e9f3215048aa"))
+  (text "Marcadores de alimentacao (so para a verificacao eletrica)"
+    (exclude_from_sim no)
+    (at 25.4 236.22 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+        (bold yes))
+      (justify left bottom))
+    (uuid "0e6b9294-9885-5d63-a95c-17e34c650d24"))
+  (no_connect
+    (at 106.68 132.08)
+    (uuid "1b4f00d1-a62f-5176-910b-810ef28b4296"))
+  (no_connect
+    (at 232.41 113.03)
+    (uuid "42f0640a-86aa-5862-b14e-9bc3235c2f25"))
+  (no_connect
+    (at 232.41 115.57)
+    (uuid "7849d36d-dd59-5e70-8119-6d09bb2ecd75"))
+  (label "MAK_B+"
+    (at 26.67 36.83 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "5e69a524-b7de-554e-ba3c-7be2565bfb67"))
+  (label "MAK_DATA"
+    (at 26.67 39.37 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "1222e393-b5e0-50b7-9130-4dfbd452d673"))
+  (label "MAK_EN"
+    (at 26.67 41.91 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "064aefec-db5f-5200-a0bc-01c6fc7f02f8"))
+  (label "GND"
+    (at 26.67 44.45 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "493f2309-831e-5e2c-97f5-2d60581ff6f5"))
+  (label "MAK_B+"
+    (at 63.5 33.02 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "e9b73879-2839-55a6-b2fb-36b5520cace6"))
+  (label "MAK_F"
+    (at 63.5 38.1 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "de360657-04c1-59b7-82ce-805eca0e5ec8"))
+  (label "VIN_BUCK"
+    (at 77.47 35.56 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "9a2273b1-6b08-553f-bbe3-47533f4c1e7b"))
+  (label "MAK_F"
+    (at 85.09 35.56 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "c1b4ab66-e14a-53f5-b10f-97d6871fc9bf"))
+  (label "VIN_BUCK"
+    (at 97.79 35.56 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "02a836a4-7916-5aaf-bc04-1df3cc1f1c35"))
+  (label "GND"
+    (at 105.41 35.56 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "927b353a-40f5-5f69-92b3-4a800c7e7dae"))
+  (label "VIN_BUCK"
+    (at 116.84 31.75 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "55af9a3f-46a7-55dc-ac98-c6738417cceb"))
+  (label "GND"
+    (at 116.84 39.37 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "79b7b5b2-5837-593f-bcb1-a8a2c28681e4"))
+  (label "VIN_BUCK"
+    (at 127 31.75 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "de5093c5-0dd2-56bf-88f5-6911b7799602"))
+  (label "GND"
+    (at 127 39.37 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "903886b3-cbc3-5860-ae1e-2afab97021f8"))
+  (label "VIN_BUCK"
+    (at 71.12 62.23 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "960c16d5-63b1-5335-8eed-f4c780ddc3c4"))
+  (label "GND"
+    (at 71.12 64.77 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "d164cc06-295d-5d64-a850-89345739a3e1"))
+  (label "V5_BUCK"
+    (at 91.44 62.23 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "27c25da2-f2e4-580a-bfde-15cbe8ab5782"))
+  (label "GND"
+    (at 91.44 64.77 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "59a12199-a1e2-57f0-a801-e279870b21dd"))
+  (label "VSYS"
+    (at 113.03 63.5 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "3ce7e9d1-9353-549d-96f4-30bbd0322dbb"))
+  (label "V5_BUCK"
+    (at 120.65 63.5 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "3b66175f-a9fc-5b6e-b056-752d9d8f5089"))
+  (label "VSYS"
+    (at 45.72 107.95 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "da3558fb-1656-55c8-9a15-6c02b0111cf3"))
+  (label "GND"
+    (at 45.72 110.49 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "83968e72-e829-5762-8b12-91d5d17009be"))
+  (label "BAT+"
+    (at 45.72 113.03 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "1464fee0-79ba-5bed-9caf-20ccbd74a833"))
+  (label "BAT-"
+    (at 45.72 115.57 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "8b6f229d-30bf-5289-828d-2a9925c735f2"))
+  (label "VBAT_OUT"
+    (at 66.04 107.95 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "e05e03f7-3c35-5e60-9459-6450cd2baaea"))
+  (label "GND"
+    (at 66.04 110.49 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "5eb46154-74c2-52eb-8a74-054b84859fc2"))
+  (label "BAT+"
+    (at 93.98 107.95 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "603d5e8b-994d-58fe-b50b-c36ba3627b87"))
+  (label "BAT-"
+    (at 93.98 110.49 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "e9f94155-0b2e-512c-89ba-17142000709e"))
+  (label "VBAT_SW"
+    (at 106.68 127 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "37a5eca8-f55e-5fd7-8bc6-cba79ca3e1f7"))
+  (label "VBAT_OUT"
+    (at 96.52 129.54 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "1a4cffcd-79b8-520a-aba9-90effe4411b7"))
+  (label "VSYS"
+    (at 118.11 129.54 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "13a4ec1e-adfe-5d5e-9d4b-f6f5b4e8a257"))
+  (label "VBAT_SW"
+    (at 125.73 129.54 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "565ce091-359d-5979-9d21-38cb128e3aad"))
+  (label "+3V3"
+    (at 209.55 107.95 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "93f2262f-7560-5c10-a367-ed28c043f1c7"))
+  (label "GND"
+    (at 209.55 110.49 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "1216c0e8-26fd-567b-81b7-9aebc35190d6"))
+  (label "SCL"
+    (at 232.41 107.95 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "cd5fc88b-9dbe-5b4f-8284-e06c07e08134"))
+  (label "SDA"
+    (at 232.41 110.49 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "9251e7fc-3590-5b1f-8370-c6d59898866f"))
+  (label "BAT+"
+    (at 241.3 111.76 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "2c00760d-0995-54cc-94cc-025822339190"))
+  (label "BUZ"
+    (at 209.55 36.83 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "cc1b5a6b-7d71-5858-a272-7fc502eb8ca6"))
+  (label "NTC"
+    (at 209.55 39.37 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "3b902599-e233-55b7-bebb-2e9a7c191118"))
+  (label "BTN_BAK"
+    (at 209.55 41.91 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "14c6f8d2-9976-5a81-a24e-944350cee53b"))
+  (label "MAK_DATA"
+    (at 209.55 44.45 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "fc674bc2-da18-51bc-83cb-d204b2bc0cde"))
+  (label "MAK_EN"
+    (at 209.55 46.99 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "6c3893b0-c711-5051-ac48-34e86fe8376b"))
+  (label "+3V3"
+    (at 209.55 49.53 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "f2fcbaf7-d7ed-52b9-b8f0-2cb2c4e2cae2"))
+  (label "GND"
+    (at 209.55 52.07 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "a8735ce5-94a3-5216-ae09-1d186a211fca"))
+  (label "VSYS"
+    (at 209.55 54.61 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "ea1058f1-a4d1-57a8-bb8f-a51ee4c02c4d"))
+  (label "ENC_B"
+    (at 232.41 36.83 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "3440c795-b913-5ead-a1c8-e8967bbbf388"))
+  (label "ENC_A"
+    (at 232.41 39.37 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "3cb10f27-c278-5d79-a65a-5bd4cecdbd63"))
+  (label "LED_R"
+    (at 232.41 41.91 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "5e38eb76-0a44-5f82-bd19-e71efe7b6ca6"))
+  (label "BTN_CON"
+    (at 232.41 44.45 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "6171399d-92ae-5f53-927c-0ec29ac63af4"))
+  (label "BTN_PSH"
+    (at 232.41 46.99 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "d6313690-ea64-5f16-8ba0-04c1b56604f2"))
+  (label "LED_G"
+    (at 232.41 49.53 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "b6ccd8b1-c000-56f7-ba21-bfd4533a8f6d"))
+  (label "SCL"
+    (at 232.41 52.07 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "f15b5691-594f-5587-b9d7-bd406aa9d053"))
+  (label "SDA"
+    (at 232.41 54.61 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "4df76001-1c53-5604-bca4-66d7c07fa220"))
+  (label "+3V3"
+    (at 256.54 29.21 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "0e330e6c-a56b-5af3-b70e-72e0067e7955"))
+  (label "MAK_DATA"
+    (at 256.54 36.83 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "b8fea100-fe7e-5455-b4d5-0a7f0b190794"))
+  (label "+3V3"
+    (at 266.7 29.21 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "61c01bc6-2e85-5c61-b297-2eac1b36b6e4"))
+  (label "MAK_EN"
+    (at 266.7 36.83 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "3aad2a93-babe-5e3f-94d0-8eb8e7795cb7"))
+  (label "MAK_DATA"
+    (at 252.73 53.34 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "5e87e556-36e0-50cb-926b-7e1746ac22e3"))
+  (label "GND"
+    (at 260.35 53.34 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "036dda09-f28d-5c4a-b9b7-987bfda7580f"))
+  (label "MAK_EN"
+    (at 267.97 53.34 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "bada9c98-ab9d-56e5-9f45-0672b3bce498"))
+  (label "GND"
+    (at 275.59 53.34 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "48115483-c7d3-556c-8343-0d4f828b713d"))
+  (label "VSYS"
+    (at 287.02 34.29 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "6be5f7d4-0360-5cb5-a260-882b5439ec1c"))
+  (label "GND"
+    (at 287.02 41.91 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "2a4263d8-709f-53fc-b981-6f4f2bb16f56"))
+  (label "+3V3"
+    (at 297.18 34.29 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "31cded25-fbdd-5235-80c6-2ca83ec8f6e3"))
+  (label "GND"
+    (at 297.18 41.91 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "6c124de6-85b4-5f63-bfe5-125f294c433c"))
+  (label "+3V3"
+    (at 194.31 180.34 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "5aeac409-bc71-5c7a-886b-c082f333549e"))
+  (label "GND"
+    (at 194.31 182.88 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "77002658-692b-5cf0-a1d7-f5f194b88069"))
+  (label "BTN_BAK"
+    (at 194.31 185.42 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "db3509f8-cade-53a6-97c0-ca5ebd934985"))
+  (label "ENC_B"
+    (at 194.31 187.96 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "cb0fe513-c43d-5f8f-9c4b-6e6069a22445"))
+  (label "ENC_A"
+    (at 194.31 190.5 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "104b25c1-4e88-585e-a5c2-d7a7f5cc27cb"))
+  (label "BTN_PSH"
+    (at 194.31 193.04 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "bceec5f4-2087-58ba-8102-d7b81bf09dc8"))
+  (label "SCL"
+    (at 194.31 195.58 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "46f4a65f-75a0-5aed-9676-cdf0583859ec"))
+  (label "SDA"
+    (at 194.31 198.12 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "a5aa246c-b438-5623-b05e-8803bdb565dc"))
+  (label "BTN_CON"
+    (at 194.31 200.66 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "65017df3-3d6b-5527-8d75-caeea6538fb1"))
+  (label "+3V3"
+    (at 228.6 176.53 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "d0632d11-6ed3-5f88-884c-0efb249a002f"))
+  (label "SDA"
+    (at 228.6 184.15 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "4f7998e9-d56a-565b-bf65-d19223b96658"))
+  (label "+3V3"
+    (at 238.76 176.53 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "5bb71de6-381f-542f-a05b-887f3ec6da3a"))
+  (label "SCL"
+    (at 238.76 184.15 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "5ec564e3-234b-59a0-8d5f-cee9cd438f46"))
+  (label "LED_G"
+    (at 254 179.07 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "3735c4ec-de31-56e8-85bf-779116c95efa"))
+  (label "LED_G_A"
+    (at 254 186.69 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "5e010513-cea0-51eb-8d01-13de927045b5"))
+  (label "GND"
+    (at 260.35 193.04 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "2557bb03-e985-5895-ba26-ce511dd20957"))
+  (label "LED_G_A"
+    (at 267.97 193.04 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "b175144d-2f37-5ec9-adee-d0f4adf57673"))
+  (label "LED_R"
+    (at 279.4 179.07 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "e0880082-937b-57cb-9fed-1e98ec70d7c3"))
+  (label "LED_R_A"
+    (at 279.4 186.69 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "828ba793-a6a5-5679-978b-b80745362e85"))
+  (label "GND"
+    (at 285.75 193.04 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "cbe13d74-0e14-5d60-bb02-5135ea059635"))
+  (label "LED_R_A"
+    (at 293.37 193.04 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "4092d8d5-ad25-56f9-8805-83e0abb549a8"))
+  (label "BUZ"
+    (at 231.14 207.01 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "9b71c0bf-d030-535c-aba2-0d47077f92a3"))
+  (label "BUZ_B"
+    (at 231.14 214.63 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "59f81ac9-3490-54ac-b9c6-08bcc7ab28f0"))
+  (label "BUZ_B"
+    (at 241.3 214.63 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "9d8a839e-a36f-5add-b1c0-68ce6af66525"))
+  (label "GND"
+    (at 241.3 222.25 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "1c60cbb6-b6ec-5fd1-8f40-2e9829c88e81"))
+  (label "BUZ_B"
+    (at 248.92 210.82 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "db578be2-22ff-5168-8882-a1d5dbe31dd0"))
+  (label "GND"
+    (at 256.54 215.9 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "156def9f-7ea9-5499-86cd-2acc86530a8c"))
+  (label "BUZ_K"
+    (at 256.54 205.74 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "9c0f9dad-8946-574f-b0ef-c54dce8edfa4"))
+  (label "VSYS"
+    (at 271.78 200.66 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "7f98c357-2a65-57fa-87a8-612da5828439"))
+  (label "BUZ_K"
+    (at 271.78 205.74 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "530766dc-eae3-5049-8822-b287dac224dd"))
+  (label "VSYS"
+    (at 285.75 210.82 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "f4323e62-a6cb-50a1-a1f4-44dfe2850ef3"))
+  (label "BUZ_K"
+    (at 293.37 210.82 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "99d27a70-e5db-5d91-955f-420175754f0d"))
+  (label "NTC"
+    (at 25.4 185.42 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "ed224626-7ceb-574d-8826-450289dc20ff"))
+  (label "+3V3"
+    (at 50.8 179.07 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "35686ca0-a6c9-5feb-9783-900a793f02e2"))
+  (label "NTC"
+    (at 50.8 186.69 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "48df8f5a-c262-568b-a767-58cc45f806fa"))
+  (label "NTC"
+    (at 60.96 186.69 90)
+    (effects
+      (font
+        (size 1 1))
+      (justify left bottom))
+    (uuid "a075349f-a7bb-50d3-b14f-23a02362b0ca"))
+  (label "GND"
+    (at 60.96 194.31 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "83159967-e00c-5a6f-b11b-9b25888a5a46"))
+  (label "GND"
+    (at 25.4 248.92 270)
+    (effects
+      (font
+        (size 1 1))
+      (justify right bottom))
+    (uuid "5b4c8894-94ad-5aab-999f-6ae907647eed"))
+  (symbol
+    (lib_id "MakitaOBI:Makita_LXT")
+    (at 35.56 40.64 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "37e7dc94-4413-585b-bf10-9d6e0be7ded2")
+    (property "Reference" "J1"
+      (at 41.91 33.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Makita LXT (fios do conector laranja)"
+      (at 35.56 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "MakitaOBI:Makita_Pads"
+      (at 35.56 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 35.56 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 35.56 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "348d501f-a25c-5594-9bf8-4753f7b67da1"))
+    (pin "2"
+      (uuid "938238aa-8cb9-5ac7-a956-571e85a90771"))
+    (pin "3"
+      (uuid "01a47935-c686-56ed-a7a5-648361b90357"))
+    (pin "4"
+      (uuid "229b250e-6a9d-516d-a84a-5d03b730d50e"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "J1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:Polyfuse_Small")
+    (at 63.5 35.56 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "45d07a00-1c71-531c-85dd-f5d95132af59")
+    (property "Reference" "F1"
+      (at 66.04 34.29 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "0,5 A 1206"
+      (at 66.04 36.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Fuse:Fuse_1206_3216Metric"
+      (at 66.04 35.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 66.04 35.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" ""
+      (at 66.04 35.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "41c9e8f0-5278-598c-82eb-fa6f631f8c58"))
+    (pin "2"
+      (uuid "89ba9c2b-aef5-5a05-ae98-bb0a5aeceede"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "F1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Diode:SS34")
+    (at 81.28 35.56 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "47910d81-768c-51f8-92b1-72da39eacaf5")
+    (property "Reference" "D1"
+      (at 87.63 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "SS34 (polaridade)"
+      (at 81.28 39.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SMA"
+      (at 81.28 41.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 81.28 44.45 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C8678"
+      (at 81.28 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "de9636f5-5fe6-54f9-8ccc-ea277569747e"))
+    (pin "2"
+      (uuid "11efd3dd-b9d5-592b-9668-a703ebc07111"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "D1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Diode:SMAJ24A")
+    (at 101.6 35.56 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "977afbe6-d65c-5278-9276-fc904e39db1e")
+    (property "Reference" "D2"
+      (at 107.95 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "SMAJ24A"
+      (at 101.6 39.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SMA"
+      (at 101.6 41.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 101.6 44.45 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C113962"
+      (at 101.6 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "0a0650bf-cd83-56d7-85a9-05f803f9c791"))
+    (pin "2"
+      (uuid "353bf89b-f1b9-57c0-9d7e-daa755c9dac6"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "D2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 116.84 35.56 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e708a1d5-1b3c-5278-aadf-3628fcdad4dd")
+    (property "Reference" "C1"
+      (at 119.38 34.29 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10uF 50V"
+      (at 119.38 36.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+      (at 119.38 35.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 119.38 35.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" ""
+      (at 119.38 35.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "38f6f18d-c3c2-5cd2-badf-d1d95bb6f6e7"))
+    (pin "2"
+      (uuid "76cf5c2b-2b05-5e29-b4d9-2020c3a17f10"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "C1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 127 35.56 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c0445c5d-0078-55ab-8c11-6225af487389")
+    (property "Reference" "C2"
+      (at 129.54 34.29 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100nF 50V"
+      (at 129.54 36.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 129.54 35.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 129.54 35.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C14663"
+      (at 129.54 35.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "2544caef-2720-5a3d-a5c6-2af1295ffcde"))
+    (pin "2"
+      (uuid "d2dc2b95-e65b-568b-b0d5-f05c6b842127"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "C2")
+          (unit 1)))))
+  (symbol
+    (lib_id "MakitaOBI:Modulo_MP1584")
+    (at 81.28 63.5 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "086928f4-3657-51ba-acea-18e83d64fc26")
+    (property "Reference" "M4"
+      (at 87.63 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "MP1584 (modulo, 5 V)"
+      (at 81.28 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "MakitaOBI:Modulo_MP1584"
+      (at 81.28 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 81.28 73.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 81.28 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "13e55e02-853f-5bc5-9419-45c385735d1c"))
+    (pin "2"
+      (uuid "b31325c8-a3bc-558f-90b6-8af00049d2b3"))
+    (pin "3"
+      (uuid "632f9871-1a18-5ef7-8b54-4d2fd728f589"))
+    (pin "4"
+      (uuid "d6b4ece3-eb51-5f97-b5eb-e210dcae6872"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "M4")
+          (unit 1)))))
+  (symbol
+    (lib_id "Diode:SS14")
+    (at 116.84 63.5 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5855fd15-fb44-5874-8cda-f5cfcfd00381")
+    (property "Reference" "D3"
+      (at 123.19 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "SS14 (Makita -> 5V)"
+      (at 116.84 67.31 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SMA"
+      (at 116.84 69.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 116.84 72.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C2480"
+      (at 116.84 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "ef898538-4557-52ab-be82-3581b00ff0fa"))
+    (pin "2"
+      (uuid "82003f0a-16ec-5239-ae8a-b85009abb271"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "D3")
+          (unit 1)))))
+  (symbol
+    (lib_id "MakitaOBI:Modulo_TP4056")
+    (at 55.88 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bdcfa3a2-9f62-516e-9047-5d3b2c095811")
+    (property "Reference" "M3"
+      (at 62.23 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "TP4056 com protecao (modulo)"
+      (at 55.88 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "MakitaOBI:Modulo_TP4056"
+      (at 55.88 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 55.88 124.46 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 55.88 127 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "d8f97b59-c6c8-5330-a37f-e83ab242392d"))
+    (pin "2"
+      (uuid "510bb217-aac2-5034-9f9b-f42eaab5d714"))
+    (pin "3"
+      (uuid "5acf1c9f-9377-5f53-984b-c4d191c61014"))
+    (pin "4"
+      (uuid "af92cb25-7868-5c40-8911-62ce92d9c041"))
+    (pin "5"
+      (uuid "999beae0-44d3-54ef-987d-dd00f8d13f54"))
+    (pin "6"
+      (uuid "9a3726fc-5002-5115-828c-b52b869531d3"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "M3")
+          (unit 1)))))
+  (symbol
+    (lib_id "MakitaOBI:Pontos_Bateria")
+    (at 101.6 109.22 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c7768a51-d3ed-5fd2-bc10-240f9acb00c4")
+    (property "Reference" "J2"
+      (at 107.95 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Bateria interna (fios soldados)"
+      (at 101.6 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "MakitaOBI:Pontos_Fio_2"
+      (at 101.6 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 101.6 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 101.6 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "3b2b9382-521c-5d28-86a9-c6954c7ed941"))
+    (pin "2"
+      (uuid "9141b8e5-6925-5bc8-9787-654bc8357048"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "J2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Switch:SW_SPDT")
+    (at 101.6 129.54 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "0ad8692e-7543-5c9a-b914-7bdff8b3176e")
+    (property "Reference" "SW1"
+      (at 107.95 123.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Liga/desliga"
+      (at 101.6 135.89 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Button_Switch_SMD:SW_SPDT_Shouhan_MSK12C02"
+      (at 101.6 138.43 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 101.6 140.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C431540"
+      (at 101.6 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "d9e68e24-103c-5dfc-819f-daa5870c4f94"))
+    (pin "2"
+      (uuid "893102b7-fa4a-518f-ad67-4035e89639c9"))
+    (pin "3"
+      (uuid "687f2cae-2078-550a-9b2e-3b42ab613d55"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "SW1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Diode:SS14")
+    (at 121.92 129.54 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b8c232ec-d9f3-560e-8b5e-c6167dfe5822")
+    (property "Reference" "D6"
+      (at 128.27 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "SS14 (bateria -> 5V)"
+      (at 121.92 133.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SMA"
+      (at 121.92 135.89 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 121.92 138.43 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C2480"
+      (at 121.92 140.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "03678858-813a-58ac-814f-e2444184adc5"))
+    (pin "2"
+      (uuid "00d9b6ef-fda1-53bd-ad4e-6adefa86089f"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "D6")
+          (unit 1)))))
+  (symbol
+    (lib_id "MakitaOBI:Modulo_MAX17048")
+    (at 220.98 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b7d5b48b-e9c5-5247-a2cb-4bfc38a44a74")
+    (property "Reference" "M5"
+      (at 227.33 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "MAX17048 (modulo)"
+      (at 220.98 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "MakitaOBI:Modulo_MAX17048"
+      (at 220.98 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 220.98 124.46 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 220.98 127 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "ee1df569-7b84-55dc-90a6-9931ec6d52cc"))
+    (pin "2"
+      (uuid "01dde4de-d3a0-5b45-9c3f-e7943d0c20be"))
+    (pin "3"
+      (uuid "628725cd-44d6-59ec-99c6-a12c9acd9cc7"))
+    (pin "4"
+      (uuid "5965eeed-edec-58cf-be6c-1559de3ea521"))
+    (pin "5"
+      (uuid "92b35ec3-10d7-502b-88c6-169a09a78f70"))
+    (pin "6"
+      (uuid "afeb5f48-80e8-5b44-879c-1f7579879ba6"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "M5")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x01")
+    (at 246.38 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8e211f0e-0cc0-594a-9999-0b6cf105e333")
+    (property "Reference" "J4"
+      (at 252.73 107.95 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Fio + do cabo JST do medidor"
+      (at 246.38 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "MakitaOBI:Ponto_Fio_1"
+      (at 246.38 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 246.38 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 246.38 123.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "fc537768-c117-55c7-995f-eab976a39bcd"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "J4")
+          (unit 1)))))
+  (symbol
+    (lib_id "MakitaOBI:ESP32-C3_SuperMini")
+    (at 220.98 45.72 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a2067394-5a0a-547f-af89-4104fe99acad")
+    (property "Reference" "M1"
+      (at 227.33 33.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "ESP32-C3 SuperMini"
+      (at 220.98 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "MakitaOBI:ESP32-C3_SuperMini_SMD"
+      (at 220.98 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 220.98 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 220.98 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "2b498965-db5b-50c2-b8ca-66d1fdf810e5"))
+    (pin "2"
+      (uuid "4d2d9e71-c42f-5988-9ae0-ae30ee73482a"))
+    (pin "3"
+      (uuid "b20df534-bd4e-5627-a95e-c6d00007d9f4"))
+    (pin "4"
+      (uuid "559822e2-a9e0-5470-aaef-ad24d3307e0c"))
+    (pin "5"
+      (uuid "da85792c-a412-5b00-aaf0-18745d157749"))
+    (pin "6"
+      (uuid "769891f2-c180-5646-8677-eadb00c5f00b"))
+    (pin "7"
+      (uuid "a73ed008-4888-593d-936c-44f129166f21"))
+    (pin "8"
+      (uuid "f1f0a9ca-32fe-55aa-a3f9-06e1240abf78"))
+    (pin "9"
+      (uuid "3aa763df-3ec3-50c1-b1a0-3b3d39dc26f7"))
+    (pin "10"
+      (uuid "b0eaa599-3301-5a58-bf84-46eb76f98aa3"))
+    (pin "11"
+      (uuid "01e9d043-df1c-5972-87bb-1e6533c1fe1e"))
+    (pin "12"
+      (uuid "e31a2f21-6de4-562f-8151-3a3ea8ade373"))
+    (pin "13"
+      (uuid "eac14c79-5e8f-5c92-ab73-22b2b9f1c919"))
+    (pin "14"
+      (uuid "f404521f-965a-5017-83af-1c54635b272c"))
+    (pin "15"
+      (uuid "f64814a4-4f67-51ba-8bcf-a720999f6e0f"))
+    (pin "16"
+      (uuid "0b159c28-81fd-556c-849d-7d7b00fd04ee"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "M1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 256.54 33.02 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "76b93648-34ca-5718-8204-e0634ae08c99")
+    (property "Reference" "R6"
+      (at 259.08 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "4k7"
+      (at 259.08 34.29 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 259.08 33.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 259.08 33.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C23162"
+      (at 259.08 33.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "bc02e051-06b0-52c3-9165-ba6fa442b015"))
+    (pin "2"
+      (uuid "c70bf388-5432-5538-b2e6-7adcb0de8bb2"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "R6")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 266.7 33.02 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "97e3c254-4a82-5caf-a902-00dfb86d4eba")
+    (property "Reference" "R7"
+      (at 269.24 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "4k7"
+      (at 269.24 34.29 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 269.24 33.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 269.24 33.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C23162"
+      (at 269.24 33.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "c6513670-e0f8-5b1d-b5cc-7d57408768bf"))
+    (pin "2"
+      (uuid "632497a9-4832-5746-bd99-de4307b44d53"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "R7")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:D_TVS")
+    (at 256.54 53.34 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "197723e7-a59d-5407-8484-36cb38c38803")
+    (property "Reference" "D7"
+      (at 262.89 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "ESD 5V"
+      (at 256.54 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-323"
+      (at 256.54 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 256.54 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 256.54 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "a016657e-18cf-5f9b-b926-0d05149d1417"))
+    (pin "2"
+      (uuid "1c4e2db5-d4b9-5e6e-a843-6ff361cd0ca9"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "D7")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:D_TVS")
+    (at 271.78 53.34 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "795715f2-ee44-5281-b5de-2f0b8143856a")
+    (property "Reference" "D8"
+      (at 278.13 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "ESD 5V"
+      (at 271.78 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-323"
+      (at 271.78 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 271.78 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 271.78 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "041f1f8c-e1e9-5869-a0a6-561ce8d82449"))
+    (pin "2"
+      (uuid "91af46a6-4cd3-5b63-9697-bde6fdc12dd4"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "D8")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 287.02 38.1 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "11140570-ce10-5da4-8b2e-3f4b17cc5a8f")
+    (property "Reference" "C10"
+      (at 289.56 36.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10uF"
+      (at 289.56 39.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 289.56 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 289.56 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C15850"
+      (at 289.56 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "4344e1a2-aa80-5e5d-a240-66bfeff1560c"))
+    (pin "2"
+      (uuid "3532f5ca-7b54-5c5e-be16-c514c8986507"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "C10")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 297.18 38.1 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c8841890-b747-5baf-b8db-3ee6fd40f334")
+    (property "Reference" "C11"
+      (at 299.72 36.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100nF"
+      (at 299.72 39.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 299.72 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 299.72 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C14663"
+      (at 299.72 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "61a2685d-8a17-5cfd-b4b4-461ef19a837f"))
+    (pin "2"
+      (uuid "be56fb1f-2510-57ef-8860-513f17959490"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "C11")
+          (unit 1)))))
+  (symbol
+    (lib_id "MakitaOBI:OLED_SH1106_Encoder")
+    (at 205.74 190.5 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6b843559-070f-5dda-b555-be9ff19b84c5")
+    (property "Reference" "M2"
+      (at 212.09 176.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Modulo OLED 1,3\" SH1106 + EC11"
+      (at 205.74 204.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "MakitaOBI:Modulo_OLED_Encoder"
+      (at 205.74 207.01 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 205.74 209.55 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 205.74 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "621f45eb-b252-58ac-a9c8-05a7cb9bb3fe"))
+    (pin "2"
+      (uuid "16511846-8aa9-5789-b26b-d9c33187d6a3"))
+    (pin "3"
+      (uuid "ec5026e4-57ab-5327-918b-50d087c41e7e"))
+    (pin "4"
+      (uuid "14397dc2-5afe-5baa-8159-e1a00f0eb8df"))
+    (pin "5"
+      (uuid "ec4094f2-a84e-5898-be9a-3738c658da18"))
+    (pin "6"
+      (uuid "3184ee4a-cfc8-5944-b14b-d6a3eec090b9"))
+    (pin "7"
+      (uuid "94a99d3b-3eba-5c4b-bb8b-84805af4731a"))
+    (pin "8"
+      (uuid "472f80a6-d106-5c86-bb0c-21aa6441984f"))
+    (pin "9"
+      (uuid "1b9ed7d3-ff65-5eea-9f38-635851a3a809"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "M2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 228.6 180.34 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp yes)
+    (uuid "c1f3678a-ba7b-5836-94ab-fd66e50c0b16")
+    (property "Reference" "R8"
+      (at 231.14 179.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "4k7"
+      (at 231.14 181.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 231.14 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 231.14 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C23162"
+      (at 231.14 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "fcf4b27b-73e1-5c6c-b3f6-8da3376be12d"))
+    (pin "2"
+      (uuid "44f7e285-caf3-5e1c-b388-03157140e65a"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "R8")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 238.76 180.34 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp yes)
+    (uuid "fa461b60-d668-513e-be46-3f40f15569a0")
+    (property "Reference" "R9"
+      (at 241.3 179.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "4k7"
+      (at 241.3 181.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 241.3 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 241.3 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C23162"
+      (at 241.3 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "024aacf2-1269-557d-881c-c2a4f7c08696"))
+    (pin "2"
+      (uuid "10645625-fe46-52c0-bbb8-299fd9ba7f9b"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "R9")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 254 182.88 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8b05da33-1a6e-56f6-8c41-1ff01aaba505")
+    (property "Reference" "R10"
+      (at 256.54 181.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "330R"
+      (at 256.54 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 256.54 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 256.54 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C23138"
+      (at 256.54 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "ac6817da-0eb7-59d9-8497-864021170783"))
+    (pin "2"
+      (uuid "4e281257-b1b5-5a29-ae77-71c65bdbde89"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "R10")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:LED")
+    (at 264.16 193.04 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "984ca423-358f-5836-8701-c0188db6cb7e")
+    (property "Reference" "D9"
+      (at 270.51 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Verde"
+      (at 264.16 196.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0603_1608Metric"
+      (at 264.16 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 264.16 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C72043"
+      (at 264.16 204.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "c82a1605-fae2-5771-abb8-24c69639f309"))
+    (pin "2"
+      (uuid "264b462a-2690-534f-9952-9067be56b96e"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "D9")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 279.4 182.88 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2b5d9ce8-7c1e-5a6a-b96b-387a94b4e8a2")
+    (property "Reference" "R11"
+      (at 281.94 181.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "330R"
+      (at 281.94 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 281.94 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 281.94 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C23138"
+      (at 281.94 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "744e259a-dea8-5679-8a9d-faf9dcd2ebcd"))
+    (pin "2"
+      (uuid "686d75db-284c-505d-bf67-ab7e4c24df31"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "R11")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:LED")
+    (at 289.56 193.04 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "642fe809-5353-56fb-bd53-988348519912")
+    (property "Reference" "D10"
+      (at 295.91 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Vermelho"
+      (at 289.56 196.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0603_1608Metric"
+      (at 289.56 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 289.56 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C2286"
+      (at 289.56 204.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "bdf7e20c-b27d-5680-81ca-68c1fa21a030"))
+    (pin "2"
+      (uuid "eda9970e-d8ee-59da-bf90-f8569d4ffcbb"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "D10")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 231.14 210.82 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "579d4c00-d20b-5861-a00c-425c7f352018")
+    (property "Reference" "R12"
+      (at 233.68 209.55 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1k"
+      (at 233.68 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 233.68 210.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 233.68 210.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C21190"
+      (at 233.68 210.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "8848a894-3b3f-58bb-af3f-ffef36bae19d"))
+    (pin "2"
+      (uuid "3cd826a7-9cec-5663-a750-c20e6ac55bae"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "R12")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 241.3 218.44 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "864e1740-630e-5ccf-9ee1-f0a92498e3fd")
+    (property "Reference" "R13"
+      (at 243.84 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 243.84 219.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 243.84 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 243.84 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C25804"
+      (at 243.84 218.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "f5e72930-3c7f-56a4-89a0-74c17c6bcde6"))
+    (pin "2"
+      (uuid "039bab0c-45a6-5d30-9ac3-ecfe5662370c"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "R13")
+          (unit 1)))))
+  (symbol
+    (lib_id "Transistor_BJT:MMBT3904")
+    (at 254 210.82 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6280bb0d-8487-54ec-9e55-673b7829860d")
+    (property "Reference" "Q2"
+      (at 260.35 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "MMBT3904"
+      (at 254 219.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 254 222.25 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 254 224.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C20526"
+      (at 254 227.33 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "f2cd9f1a-ed58-5b66-8ed7-a284de0b022a"))
+    (pin "2"
+      (uuid "1bc96df5-bd8f-5422-9c48-e0134b355021"))
+    (pin "3"
+      (uuid "62ee6d17-afa2-5845-b60a-8487bdbdd072"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "Q2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:Buzzer")
+    (at 274.32 203.2 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "710d0b93-93c1-5903-9f01-93c169622924")
+    (property "Reference" "BZ1"
+      (at 280.67 196.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "MLT-8530 (passivo)"
+      (at 274.32 209.55 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Buzzer_Beeper:MagneticBuzzer_CUI_CMT-8504-100-SMT"
+      (at 274.32 212.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 274.32 214.63 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C94599"
+      (at 274.32 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "0b8798e8-acbe-5492-9d8f-7205a60de933"))
+    (pin "2"
+      (uuid "ff6ab812-b59d-553e-a3a2-7cb73812b18b"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "BZ1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Diode:1N4148WS")
+    (at 289.56 210.82 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "85c2e11f-1dd6-5a88-843e-f6f392ac3e48")
+    (property "Reference" "D11"
+      (at 295.91 207.01 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "1N4148WS"
+      (at 289.56 214.63 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-323"
+      (at 289.56 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 289.56 219.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C2128"
+      (at 289.56 222.25 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "6c849f17-2a41-505b-8df4-03d89bf2f6e5"))
+    (pin "2"
+      (uuid "a3dcae52-bd11-5e0b-8fe0-3e8589deae26"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "D11")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x01")
+    (at 30.48 185.42 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6239e984-bab1-530b-b1d3-4f5cd792cbcb")
+    (property "Reference" "J3"
+      (at 36.83 181.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "NTC (fio amarelo)"
+      (at 30.48 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "MakitaOBI:Ponto_Fio_1"
+      (at 30.48 191.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 30.48 194.31 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 30.48 196.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "500a8d47-4472-5a14-a33a-994a2173c50e"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "J3")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 50.8 182.88 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp yes)
+    (uuid "817860a6-a796-5c12-a6e1-70a0e0107ddf")
+    (property "Reference" "R14"
+      (at 53.34 181.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 53.34 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 53.34 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 53.34 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C25804"
+      (at 53.34 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "3647c142-ba9d-5f6c-8df5-7f71b79bf4e6"))
+    (pin "2"
+      (uuid "21b937f0-d099-5322-abf3-b0f389a475de"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "R14")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 60.96 190.5 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e710ea32-5609-5bce-bc28-c2ffa950bf3e")
+    (property "Reference" "C12"
+      (at 63.5 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100nF"
+      (at 63.5 191.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 63.5 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 63.5 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "LCSC" "C14663"
+      (at 63.5 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (pin "1"
+      (uuid "a4f81c08-3340-5b9b-8ec2-0f4b837c86aa"))
+    (pin "2"
+      (uuid "53826a4a-aac9-50c2-8f37-1af50e159013"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "C12")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 25.4 248.92 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "56756d46-2787-58bc-9289-ec038e482b66")
+    (property "Reference" "#FLG01"
+      (at 25.4 242.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "PWR_FLAG"
+      (at 25.4 245.11 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (at 25.4 248.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 25.4 248.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "4bc2d99b-cd99-5b41-a7d7-f17bb29b6e91"))
+    (instances
+      (project "makita-obi"
+        (path "/cec5e9df-4b0b-5db9-bb3c-d6b472ea5aa2"
+          (reference "#FLG01")
+          (unit 1)))))
+  (sheet_instances
+    (path "/"
+      (page "1"))))

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "MakitaOBI") (type "KiCad") (uri "${KIPRJMOD}/MakitaOBI.kicad_sym") (options "") (descr "Simbolos do Makita OBI"))
+)

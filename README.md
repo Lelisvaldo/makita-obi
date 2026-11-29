@@ -17,6 +17,7 @@ Leitor de bolso para baterias **Makita 18V LXT**, open source. Encaixa na bateri
 | `LIGACAO-1-TELA-LED-BUZZER.md` | Montagem da tela, LED e buzzer |
 | `LIGACAO-2-BATERIA.md` | Ligação da bateria Makita e o que foi corrigido |
 | `LISTA-DE-MATERIAL.md`, `SEPARAR-NA-MESA.md` | Peças |
+| `hardware/` | Placa própria (KiCad): esquema, lista de peças e, depois, o desenho da placa |
 | `firmware-obi-esp32/` | Firmware do aparelho (PlatformIO) |
 | `teste-hardware/` | Programa de teste da tela, botões, LED e buzzer |
 | `diag-makita/` | Diagnóstico da linha DATA/ENABLE da bateria |

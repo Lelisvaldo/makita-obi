@@ -11,3 +11,15 @@ Thumbs.db
 privado/
 # Gerado por previa/gerar-fontes.py a partir da biblioteca U8g2
 previa/fontes-u8g2.js
+hardware/svg/
+hardware/*.rpt
+hardware/*-backups/
+hardware/fp-info-cache
+hardware/*.kicad_prl
+hardware/tools/__pycache__/
+hardware/tools/freerouting/
+hardware/fabricacao/gerber/
+hardware/*.dsn
+hardware/*.ses
+hardware/rota.log
+hardware/drc.rpt
