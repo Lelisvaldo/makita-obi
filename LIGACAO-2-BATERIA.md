@@ -19,25 +19,13 @@
 
 ## 📟 O que o aparelho faz
 
-A C3 lê a bateria sozinha **a cada 3 segundos**.
-
-| Controle | Função |
-|---|---|
-| **Girar** | Troca de página (1: resumo, 2: células, 3: datas, temperaturas e erro) |
-| **CONFIRM** ou **apertar o giratório** | Lê de novo na hora, com bipe |
-| **LED verde** | Bateria OK |
-| **LED vermelho** + 2 bipes graves | Travada ou com erro |
-| LED apagado e "Encaixe a bateria" | Sem bateria |
-
-**Pelo Wi-Fi (celular ou PC):**
-- Rede **OpenBatteryInfo**, senha `12345678`.
-- Página: **http://192.168.4.1**.
+Veja o manual em [COMO-USAR.md](COMO-USAR.md). O Wi-Fi agora é a rede **`Makita-OBI`** (senha `12345678`), em **http://192.168.4.1**.
 
 ## 🔧 O que foi corrigido no firmware (`firmware-obi-esp32`)
 
 | Problema | Correção |
 |---|---|
-| Só tentava entrar numa rede de casa | Cria a rede própria **OpenBatteryInfo**, sem rota de internet (o celular e o PC continuam com internet) |
+| Só tentava entrar numa rede de casa | Cria a rede própria (**OpenBatteryInfo**, na 0.2.0 virou **Makita-OBI**), sem rota de internet (o celular e o PC continuam com internet) |
 | Nunca ouvia a bateria | O pino DATA não era configurado como entrada digital na partida |
 | Capacidade errada (23,2 Ah) | Lia o byte 18; o certo é o 16 (3,0 Ah) |
 | Leitura com lixo de vez em quando (2049 cargas) | Lê duas vezes e só aceita se as duas forem iguais |

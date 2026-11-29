@@ -12,6 +12,7 @@ Leitor de bolso para baterias **Makita 18V LXT**, open source. Encaixa na bateri
 
 | Pasta / arquivo | O que tem |
 |---|---|
+| `COMO-USAR.md` | **Manual:** botões, menu, site e o que cada número significa |
 | `PLANO-DO-APARELHO.md` | Funções, pinos, alimentação e plano para zerar contadores |
 | `LIGACAO-1-TELA-LED-BUZZER.md` | Montagem da tela, LED e buzzer |
 | `LIGACAO-2-BATERIA.md` | Ligação da bateria Makita e o que foi corrigido |
@@ -23,6 +24,10 @@ Leitor de bolso para baterias **Makita 18V LXT**, open source. Encaixa na bateri
 | `fotos/` | Fotos das peças e desenhos das ligações |
 
 **Caixa impressa em 3D:** usamos a caixa "OBI Housing V1" de Maurice Mikkers como base. Ela não vem neste repositório porque não encontramos a licença do autor; procure pelo nome no Printables/Thingiverse.
+
+## 📶 Wi-Fi do aparelho
+
+Rede **`Makita-OBI`**, senha **`12345678`**, site em **http://192.168.4.1** (dá para mudar tudo no menu ou no site).
 
 ## ⌨️ Gravar o firmware
 

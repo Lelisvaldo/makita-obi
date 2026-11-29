@@ -10,7 +10,7 @@ Abra uma *issue* com:
 |---|---|
 | Modelo da bateria | BL1830B, BL1850B, BL1860B… |
 | O que aconteceu | "a leitura falha", "capacidade errada" |
-| Saída do serial ou do Debug do site | copie e cole o texto |
+| Saída do serial ou do Debug do site | copie e cole o texto (botão Copiar no Debug) |
 | `/api/diag` | abra `http://192.168.4.1/api/diag` e cole o resultado |
 
 ## 🔋 Testou com outra bateria?
